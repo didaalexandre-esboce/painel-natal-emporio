@@ -1,59 +1,9 @@
 {
-  "updated_at": "24/12/2026 11:27",
-  "updated_iso": "2026-12-24T11:27:40",
+  "updated_at": "24/12/2026 11:31",
+  "updated_iso": "2026-12-24T11:31:55",
   "source_fetched_at": "2026-12-24T04:58:00-03:00",
   "total_orders": 66,
   "orders": [
-    {
-      "code": "0045-C",
-      "uid": "0E56DE6E-7DE1-491E-BB42-DC050BABC934",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "09:00",
-      "horario_baixa": "",
-      "cliente": "Valdete Barrozo",
-      "whatsapp": "5543999239809",
-      "travessa_propria": "SIM",
-      "travessa_detalhe": "1 TRAVESSA",
-      "obs": "24/12 · Pronta e separada aguardando retirada",
-      "produtos": [
-        {
-          "nome": "Conchiglione de Figo com Queijo Gouda",
-          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
-          "qtd": 2.0,
-          "unidade": "Kg",
-          "qtd_fmt": "2 Kg",
-          "obs": "",
-          "travessa_propria": true
-        }
-      ]
-    },
-    {
-      "code": "0082-C",
-      "uid": "68C26784-F968-491F-8BBA-F508F0D427E7",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "10:00",
-      "horario_baixa": "",
-      "cliente": "Jade Uilli Sacca",
-      "whatsapp": "5543991803982",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12 · Mandar separado p/ preparar em casa · Pronta",
-      "produtos": [
-        {
-          "nome": "Folheado de Brie com Castanhas e Mel",
-          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
-          "qtd": 0.8,
-          "unidade": "Kg",
-          "qtd_fmt": "800g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
     {
       "code": "0042-C",
       "uid": "F0A3D48D-D1F7-4CC4-98FD-4E502A66EF8F",
@@ -125,40 +75,6 @@
       ]
     },
     {
-      "code": "0032-C",
-      "uid": "8BD5DB76-F85A-422F-8918-9566DE714A3E",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "11:00",
-      "horario_baixa": "",
-      "cliente": "Isadora Cassol Zancanaro",
-      "whatsapp": "5545999301647",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Rondelli de Ricota Defumada com Nozes",
-          "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Lombo Recheado",
-          "nome_raw": "Lombo Recheado Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
       "code": "0081-C",
       "uid": "97C50297-ABBA-484E-846F-EE6C6EFFFBF5",
       "status": "PENDENTE",
@@ -184,58 +100,6 @@
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0033-C",
-      "uid": "1B064561-F97B-4A1B-9EF2-20C6D81F5AB7",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "11:00",
-      "horario_baixa": "",
-      "cliente": "Laura Bernardes",
-      "whatsapp": "5543991017414",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Arroz com Pato Desfiado, Amêndoas e Damasco",
-          "nome_raw": "Arroz com Pato Desfiado, Amêndoas e Damasco Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Cheese Cake de Frutas Vermelhas",
-          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Petit Gateau de Chocolate 100g",
-          "nome_raw": "Petit Gateau de Chocolate 100g",
-          "qtd": 2.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "2 Unid.",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Rondelli de Ricota Defumada com Nozes",
-          "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 1.0,
           "unidade": "Kg",
           "qtd_fmt": "1 Kg",
@@ -273,49 +137,6 @@
           "qtd": 0.7,
           "unidade": "Kg",
           "qtd_fmt": "700g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0037-C",
-      "uid": "ADECC10B-CF55-4E5E-8FE3-3C9F1006674F",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "11:30",
-      "horario_baixa": "",
-      "cliente": "Marcelo Militão",
-      "whatsapp": "5543999536894",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Folheado de Brie com Castanhas e Mel",
-          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
-          "qtd": 0.8,
-          "unidade": "Kg",
-          "qtd_fmt": "800g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Farofa de Banana da Terra",
-          "nome_raw": "Farofa de Banana da Terra Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Lombo Recheado",
-          "nome_raw": "Lombo Recheado Kg",
-          "qtd": 1.5,
-          "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg",
           "obs": "",
           "travessa_propria": false
         }
@@ -402,40 +223,6 @@
           "qtd": 3.0,
           "unidade": "Kg",
           "qtd_fmt": "3 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0043-C",
-      "uid": "5B717745-CEBD-435D-BCF8-178149D86240",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "11:45",
-      "horario_baixa": "",
-      "cliente": "Regina Matos",
-      "whatsapp": "5543999940705",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Farofa Natalina",
-          "nome_raw": "Farofa Natalina Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
           "obs": "",
           "travessa_propria": false
         }
@@ -531,58 +318,6 @@
           "qtd": 3.0,
           "unidade": "Kg",
           "qtd_fmt": "3 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0023-C",
-      "uid": "A0B00986-3CDC-4D9C-B722-A6C9A23A0B2C",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "12:00",
-      "horario_baixa": "",
-      "cliente": "Juliene Nogueira",
-      "whatsapp": "5543988182348",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Pernil",
-          "nome_raw": "Pernil Kg",
-          "qtd": 2.0,
-          "unidade": "Kg",
-          "qtd_fmt": "2 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Farofa Natalina",
-          "nome_raw": "Farofa Natalina Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Queijo Brie com Castanhas e Mel",
-          "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
           "obs": "",
           "travessa_propria": false
         }
@@ -2954,6 +2689,271 @@
           "qtd": 2.0,
           "unidade": "Kg",
           "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0045-C",
+      "uid": "0E56DE6E-7DE1-491E-BB42-DC050BABC934",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "09:00",
+      "horario_baixa": "10:16",
+      "cliente": "Valdete Barrozo",
+      "whatsapp": "5543999239809",
+      "travessa_propria": "SIM",
+      "travessa_detalhe": "1 TRAVESSA",
+      "obs": "24/12 · Pronta e separada aguardando retirada",
+      "produtos": [
+        {
+          "nome": "Conchiglione de Figo com Queijo Gouda",
+          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
+          "qtd": 2.0,
+          "unidade": "Kg",
+          "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": true
+        }
+      ]
+    },
+    {
+      "code": "0082-C",
+      "uid": "68C26784-F968-491F-8BBA-F508F0D427E7",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "10:00",
+      "horario_baixa": "11:03",
+      "cliente": "Jade Uilli Sacca",
+      "whatsapp": "5543991803982",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12 · Mandar separado p/ preparar em casa · Pronta",
+      "produtos": [
+        {
+          "nome": "Folheado de Brie com Castanhas e Mel",
+          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
+          "qtd": 0.8,
+          "unidade": "Kg",
+          "qtd_fmt": "800g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0032-C",
+      "uid": "8BD5DB76-F85A-422F-8918-9566DE714A3E",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "11:00",
+      "horario_baixa": "10:44",
+      "cliente": "Isadora Cassol Zancanaro",
+      "whatsapp": "5545999301647",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Rondelli de Ricota Defumada com Nozes",
+          "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Lombo Recheado",
+          "nome_raw": "Lombo Recheado Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0033-C",
+      "uid": "1B064561-F97B-4A1B-9EF2-20C6D81F5AB7",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "11:00",
+      "horario_baixa": "10:37",
+      "cliente": "Laura Bernardes",
+      "whatsapp": "5543991017414",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Arroz com Pato Desfiado, Amêndoas e Damasco",
+          "nome_raw": "Arroz com Pato Desfiado, Amêndoas e Damasco Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Cheese Cake de Frutas Vermelhas",
+          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Petit Gateau de Chocolate 100g",
+          "nome_raw": "Petit Gateau de Chocolate 100g",
+          "qtd": 2.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "2 Unid.",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Rondelli de Ricota Defumada com Nozes",
+          "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0037-C",
+      "uid": "ADECC10B-CF55-4E5E-8FE3-3C9F1006674F",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "11:30",
+      "horario_baixa": "11:12",
+      "cliente": "Marcelo Militão",
+      "whatsapp": "5543999536894",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Folheado de Brie com Castanhas e Mel",
+          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
+          "qtd": 0.8,
+          "unidade": "Kg",
+          "qtd_fmt": "800g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Farofa de Banana da Terra",
+          "nome_raw": "Farofa de Banana da Terra Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Lombo Recheado",
+          "nome_raw": "Lombo Recheado Kg",
+          "qtd": 1.5,
+          "unidade": "Kg",
+          "qtd_fmt": "1,5 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0043-C",
+      "uid": "5B717745-CEBD-435D-BCF8-178149D86240",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "11:45",
+      "horario_baixa": "11:27",
+      "cliente": "Regina Matos",
+      "whatsapp": "5543999940705",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Farofa Natalina",
+          "nome_raw": "Farofa Natalina Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0023-C",
+      "uid": "A0B00986-3CDC-4D9C-B722-A6C9A23A0B2C",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "12:00",
+      "horario_baixa": "11:11",
+      "cliente": "Juliene Nogueira",
+      "whatsapp": "5543988182348",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Pernil",
+          "nome_raw": "Pernil Kg",
+          "qtd": 2.0,
+          "unidade": "Kg",
+          "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Farofa Natalina",
+          "nome_raw": "Farofa Natalina Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Queijo Brie com Castanhas e Mel",
+          "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
           "obs": "",
           "travessa_propria": false
         }
