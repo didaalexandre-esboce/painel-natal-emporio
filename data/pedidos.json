@@ -1,6 +1,6 @@
 {
-  "updated_at": "24/12/2026 07:32",
-  "updated_iso": "2026-12-24T07:32:27",
+  "updated_at": "24/12/2026 08:16",
+  "updated_iso": "2026-12-24T08:16:33",
   "source_fetched_at": "2026-12-24T04:58:00-03:00",
   "total_orders": 66,
   "orders": [
@@ -22,7 +22,8 @@
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.2,
           "unidade": "Kg",
-          "qtd_fmt": "1,2 Kg"
+          "qtd_fmt": "1,2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -44,28 +45,32 @@
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Tortelli de Damasco com Queijo Brie",
           "nome_raw": "Tortelli de Damasco com Queijo Brie Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Queijo Brie com Castanhas e Mel",
           "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Cheese Cake de Frutas Vermelhas",
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         }
       ]
     },
@@ -87,14 +92,16 @@
           "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.3,
           "unidade": "Kg",
-          "qtd_fmt": "300g"
+          "qtd_fmt": "300g",
+          "obs": ""
         }
       ]
     },
@@ -116,7 +123,8 @@
           "nome_raw": "Tortelli de Damasco com Queijo Brie Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         }
       ]
     },
@@ -138,28 +146,32 @@
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Bacalhau, Cebola Crispy e Lentilha",
           "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Queijo Brie com Castanhas e Mel",
           "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
           "qtd": 0.2,
           "unidade": "Kg",
-          "qtd_fmt": "200g"
+          "qtd_fmt": "200g",
+          "obs": ""
         },
         {
           "nome": "Peru Natalino Recheado com Farofa",
           "nome_raw": "Peru Natalino Recheado com Farofa Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -181,14 +193,16 @@
           "nome_raw": "Torta de Camarão Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         },
         {
           "nome": "Conchiglione de Figo com Queijo Gouda",
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -210,63 +224,72 @@
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 1.7,
           "unidade": "Kg",
-          "qtd_fmt": "1,7 Kg"
+          "qtd_fmt": "1,7 Kg",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         },
         {
           "nome": "Tender Glaceado ao Molho de Laranja e Mel",
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Tortelli de Cabotiã com Nozes",
           "nome_raw": "Tortelli de Cabotiã com Nozes Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Lasanha Quatro Queijos",
           "nome_raw": "Lasanha Quatro Queijos Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Tiramisù",
           "nome_raw": "Tiramisù Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -288,7 +311,8 @@
           "nome_raw": "Pernil Kg",
           "qtd": 1.8,
           "unidade": "Kg",
-          "qtd_fmt": "1,8 Kg"
+          "qtd_fmt": "1,8 Kg",
+          "obs": ""
         }
       ]
     },
@@ -310,28 +334,32 @@
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         },
         {
           "nome": "Rondelli de Ricota Defumada com Nozes",
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Patê de Peito de Peru",
           "nome_raw": "Patê de Peito de Peru KG",
           "qtd": 0.11,
           "unidade": "Kg",
-          "qtd_fmt": "110g"
+          "qtd_fmt": "110g",
+          "obs": ""
         },
         {
           "nome": "Torrada Neutra",
           "nome_raw": "Torrada Neutra KG",
           "qtd": 0.14,
           "unidade": "Kg",
-          "qtd_fmt": "140g"
+          "qtd_fmt": "140g",
+          "obs": ""
         }
       ]
     },
@@ -353,35 +381,40 @@
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Salada Natalina",
           "nome_raw": "Salada Natalina Unid",
           "qtd": 2.0,
           "unidade": "Unid.",
-          "qtd_fmt": "2 Unid."
+          "qtd_fmt": "2 Unid.",
+          "obs": ""
         },
         {
           "nome": "Tortelli de Damasco com Queijo Brie",
           "nome_raw": "Tortelli de Damasco com Queijo Brie Kg",
           "qtd": 2.5,
           "unidade": "Kg",
-          "qtd_fmt": "2,5 Kg"
+          "qtd_fmt": "2,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Vinho",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
           "qtd": 2.5,
           "unidade": "Kg",
-          "qtd_fmt": "2,5 Kg"
+          "qtd_fmt": "2,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Rondelli Tradicional",
           "nome_raw": "Rondelli Tradicional KG",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -403,7 +436,8 @@
           "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -425,56 +459,64 @@
           "nome_raw": "Lasanha Quatro Queijos Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Tender Glaceado ao Molho de Laranja e Mel",
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Bacalhau, Cebola Crispy e Lentilha",
           "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Pernil",
           "nome_raw": "Pernil Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -496,14 +538,16 @@
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Arroz com Bacalhau, Cebola Crispy e Lentilha",
           "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -525,42 +569,48 @@
           "nome_raw": "Torta de Camarão Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Carpaccio",
           "nome_raw": "Carpaccio KG",
           "qtd": 0.082,
           "unidade": "Kg",
-          "qtd_fmt": "82g"
+          "qtd_fmt": "82g",
+          "obs": ""
         },
         {
           "nome": "Carpaccio",
           "nome_raw": "Carpaccio KG",
           "qtd": 0.072,
           "unidade": "Kg",
-          "qtd_fmt": "72g"
+          "qtd_fmt": "72g",
+          "obs": ""
         },
         {
           "nome": "Carpaccio",
           "nome_raw": "Carpaccio KG",
           "qtd": 0.08,
           "unidade": "Kg",
-          "qtd_fmt": "80g"
+          "qtd_fmt": "80g",
+          "obs": ""
         },
         {
           "nome": "Queijo Parmesão",
           "nome_raw": "Queijo Parmesão KG",
           "qtd": 0.082,
           "unidade": "Kg",
-          "qtd_fmt": "82g"
+          "qtd_fmt": "82g",
+          "obs": ""
         },
         {
           "nome": "Molho de Alcaparra",
           "nome_raw": "Molho de Alcaparra KG",
           "qtd": 0.166,
           "unidade": "Kg",
-          "qtd_fmt": "166g"
+          "qtd_fmt": "166g",
+          "obs": ""
         }
       ]
     },
@@ -582,14 +632,16 @@
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         }
       ]
     },
@@ -611,70 +663,80 @@
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Queijo Brie com Castanhas e Mel",
           "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Folheado de Brie com Castanhas e Mel",
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Burrata ao Molho Pesto com Tomate Cereja",
           "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
           "qtd": 2.0,
           "unidade": "Unid.",
-          "qtd_fmt": "2 Unid."
+          "qtd_fmt": "2 Unid.",
+          "obs": ""
         },
         {
           "nome": "Congrio Grelhado com Mel e Amêndoas",
           "nome_raw": "Congrio Grelhado com Mel e Amêndoas Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Conchiglione de Figo com Queijo Gouda",
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Salada Natalina",
           "nome_raw": "Salada Natalina Unid",
           "qtd": 1.0,
           "unidade": "Unid.",
-          "qtd_fmt": "1 Unid."
+          "qtd_fmt": "1 Unid.",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.7,
           "unidade": "Kg",
-          "qtd_fmt": "700g"
+          "qtd_fmt": "700g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -696,28 +758,32 @@
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -739,21 +805,24 @@
           "nome_raw": "Arroz com Pato Desfiado, Amêndoas e Damasco Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         }
       ]
     },
@@ -775,21 +844,24 @@
           "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
           "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
           "qtd": 3.0,
           "unidade": "Unid",
-          "qtd_fmt": "3"
+          "qtd_fmt": "3",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Vinho",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         }
       ]
     },
@@ -811,21 +883,24 @@
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Tortelli de Damasco com Queijo Brie",
           "nome_raw": "Tortelli de Damasco com Queijo Brie Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -847,28 +922,32 @@
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 0.65,
           "unidade": "Kg",
-          "qtd_fmt": "650g"
+          "qtd_fmt": "650g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.25,
           "unidade": "Kg",
-          "qtd_fmt": "250g"
+          "qtd_fmt": "250g",
+          "obs": ""
         }
       ]
     },
@@ -890,7 +969,8 @@
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         }
       ]
     },
@@ -912,21 +992,24 @@
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Tender Glaceado ao Molho de Laranja e Mel",
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 0.3,
           "unidade": "Kg",
-          "qtd_fmt": "300g"
+          "qtd_fmt": "300g",
+          "obs": ""
         }
       ]
     },
@@ -948,14 +1031,16 @@
           "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
           "qtd": 2.0,
           "unidade": "Unid.",
-          "qtd_fmt": "2 Unid."
+          "qtd_fmt": "2 Unid.",
+          "obs": "MONTAR AS DUAS BURRATAS NO MESMO PRATO"
         },
         {
           "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
           "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
           "qtd": 2.0,
           "unidade": "Unid",
-          "qtd_fmt": "2"
+          "qtd_fmt": "2",
+          "obs": ""
         }
       ]
     },
@@ -977,7 +1062,8 @@
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -999,14 +1085,16 @@
           "nome_raw": "Pernil Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         },
         {
           "nome": "Peru Natalino Recheado com Farofa",
           "nome_raw": "Peru Natalino Recheado com Farofa Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1028,21 +1116,24 @@
           "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
           "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
           "qtd": 1.0,
           "unidade": "Unid",
-          "qtd_fmt": "1"
+          "qtd_fmt": "1",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -1064,7 +1155,8 @@
           "nome_raw": "Pernil Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1086,49 +1178,56 @@
           "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Bacalhau, Cebola Crispy e Lentilha",
           "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Tender Glaceado ao Molho de Laranja e Mel",
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Cheese Cake de Frutas Vermelhas",
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 0.7,
           "unidade": "Kg",
-          "qtd_fmt": "700g"
+          "qtd_fmt": "700g",
+          "obs": ""
         }
       ]
     },
@@ -1150,7 +1249,8 @@
           "nome_raw": "Torta de Pamito Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1172,7 +1272,8 @@
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1194,7 +1295,8 @@
           "nome_raw": "Torta de Pamito Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1216,14 +1318,16 @@
           "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
           "qtd": 1.4,
           "unidade": "Kg",
-          "qtd_fmt": "1,4 Kg"
+          "qtd_fmt": "1,4 Kg",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1245,35 +1349,40 @@
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Banoffee Doce de Leite e Banana Flambada",
           "nome_raw": "Banoffee Doce de Leite e Banana Flambada Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Cheese Cake de Frutas Vermelhas",
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1295,14 +1404,16 @@
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1324,14 +1435,16 @@
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -1353,7 +1466,8 @@
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         }
       ]
     },
@@ -1375,42 +1489,48 @@
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.2,
           "unidade": "Kg",
-          "qtd_fmt": "1,2 Kg"
+          "qtd_fmt": "1,2 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Conchiglione de Figo com Queijo Gouda",
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.2,
           "unidade": "Kg",
-          "qtd_fmt": "1,2 Kg"
+          "qtd_fmt": "1,2 Kg",
+          "obs": ""
         },
         {
           "nome": "Pernil",
           "nome_raw": "Pernil Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1432,63 +1552,72 @@
           "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
           "qtd": 2.0,
           "unidade": "Unid",
-          "qtd_fmt": "2"
+          "qtd_fmt": "2",
+          "obs": ""
         },
         {
           "nome": "Folheado de Brie com Castanhas e Mel",
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 1.7,
           "unidade": "Kg",
-          "qtd_fmt": "1,7 Kg"
+          "qtd_fmt": "1,7 Kg",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Conchiglione de Figo com Queijo Gouda",
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Rondelli de Ricota Defumada com Nozes",
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Torta de Camarão",
           "nome_raw": "Torta de Camarão Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Tender Glaceado ao Molho de Laranja e Mel",
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Peru Natalino Recheado com Farofa",
           "nome_raw": "Peru Natalino Recheado com Farofa Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1510,28 +1639,32 @@
           "nome_raw": "Pernil Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Queijo Brie com Castanhas e Mel",
           "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -1553,42 +1686,48 @@
           "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Burrata ao Molho Pesto com Tomate Cereja",
           "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
           "qtd": 1.0,
           "unidade": "Unid.",
-          "qtd_fmt": "1 Unid."
+          "qtd_fmt": "1 Unid.",
+          "obs": ""
         },
         {
           "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
           "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
           "qtd": 1.0,
           "unidade": "Unid",
-          "qtd_fmt": "1"
+          "qtd_fmt": "1",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.3,
           "unidade": "Kg",
-          "qtd_fmt": "300g"
+          "qtd_fmt": "300g",
+          "obs": ""
         },
         {
           "nome": "Paleta de Cordeiro ao Molho de Hortelã",
           "nome_raw": "Paleta de Cordeiro ao Molho de Hortelã Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Folheado de Brie com Castanhas e Mel",
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         }
       ]
     },
@@ -1610,14 +1749,16 @@
           "nome_raw": "Salada Caesar Unid",
           "qtd": 1.0,
           "unidade": "Unid.",
-          "qtd_fmt": "1 Unid."
+          "qtd_fmt": "1 Unid.",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1639,14 +1780,16 @@
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Conchiglione de Figo com Queijo Gouda",
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1668,7 +1811,8 @@
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         }
       ]
     },
@@ -1690,21 +1834,24 @@
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -1726,28 +1873,32 @@
           "nome_raw": "Arroz com Pato Desfiado, Amêndoas e Damasco Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Cheese Cake de Frutas Vermelhas",
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Petit Gateau de Chocolate 100g",
           "nome_raw": "Petit Gateau de Chocolate 100g",
           "qtd": 2.0,
           "unidade": "Unid.",
-          "qtd_fmt": "2 Unid."
+          "qtd_fmt": "2 Unid.",
+          "obs": ""
         },
         {
           "nome": "Rondelli de Ricota Defumada com Nozes",
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1769,7 +1920,8 @@
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         }
       ]
     },
@@ -1791,56 +1943,64 @@
           "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
           "qtd": 1.0,
           "unidade": "Unid",
-          "qtd_fmt": "1"
+          "qtd_fmt": "1",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "600g"
+          "qtd_fmt": "600g",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.4,
           "unidade": "Kg",
-          "qtd_fmt": "400g"
+          "qtd_fmt": "400g",
+          "obs": ""
         },
         {
           "nome": "Conchiglione de Figo com Queijo Gouda",
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 2.1,
           "unidade": "Kg",
-          "qtd_fmt": "2,1 Kg"
+          "qtd_fmt": "2,1 Kg",
+          "obs": ""
         },
         {
           "nome": "Congrio Grelhado com Mel e Amêndoas",
           "nome_raw": "Congrio Grelhado com Mel e Amêndoas Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1862,7 +2022,8 @@
           "nome_raw": "Pernil Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1884,7 +2045,8 @@
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -1906,14 +2068,16 @@
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.7,
           "unidade": "Kg",
-          "qtd_fmt": "700g"
+          "qtd_fmt": "700g",
+          "obs": ""
         }
       ]
     },
@@ -1935,21 +2099,24 @@
           "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         }
       ]
     },
@@ -1971,14 +2138,16 @@
           "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
           "qtd": 1.4,
           "unidade": "Kg",
-          "qtd_fmt": "1,4 Kg"
+          "qtd_fmt": "1,4 Kg",
+          "obs": ""
         },
         {
           "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
           "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
           "qtd": 1.0,
           "unidade": "Unid",
-          "qtd_fmt": "1"
+          "qtd_fmt": "1",
+          "obs": ""
         }
       ]
     },
@@ -2000,49 +2169,56 @@
           "nome_raw": "Lasanha Quatro Queijos Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         },
         {
           "nome": "Pernil",
           "nome_raw": "Pernil Kg",
           "qtd": 2.5,
           "unidade": "Kg",
-          "qtd_fmt": "2,5 Kg"
+          "qtd_fmt": "2,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Tender Glaceado ao Molho de Laranja e Mel",
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Tábua de Queijos e Frios",
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.2,
           "unidade": "Kg",
-          "qtd_fmt": "1,2 Kg"
+          "qtd_fmt": "1,2 Kg",
+          "obs": ""
         },
         {
           "nome": "Torta de Bacalhau",
           "nome_raw": "Torta de Bacalhau Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         }
       ]
     },
@@ -2064,42 +2240,48 @@
           "nome_raw": "Tábua de Queijos e Frios Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Salada Natalina",
           "nome_raw": "Salada Natalina Unid",
           "qtd": 1.0,
           "unidade": "Unid.",
-          "qtd_fmt": "1 Unid."
+          "qtd_fmt": "1 Unid.",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Cheese Cake de Frutas Vermelhas",
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         }
       ]
     },
@@ -2121,28 +2303,32 @@
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         },
         {
           "nome": "Lasanha Quatro Queijos",
           "nome_raw": "Lasanha Quatro Queijos Kg",
           "qtd": 1.5,
           "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg"
+          "qtd_fmt": "1,5 Kg",
+          "obs": ""
         },
         {
           "nome": "Torta de Frango",
           "nome_raw": "Torta de Frango Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.3,
           "unidade": "Kg",
-          "qtd_fmt": "300g"
+          "qtd_fmt": "300g",
+          "obs": ""
         }
       ]
     },
@@ -2164,28 +2350,32 @@
           "nome_raw": "Lasanha Quatro Queijos Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Lombo Recheado",
           "nome_raw": "Lombo Recheado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Tender Glaceado ao Molho de Laranja e Mel",
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -2207,14 +2397,16 @@
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa Natalina",
           "nome_raw": "Farofa Natalina Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -2236,14 +2428,16 @@
           "nome_raw": "Peru Natalino Recheado com Farofa Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         }
       ]
     },
@@ -2265,49 +2459,56 @@
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Lasanha Quatro Queijos",
           "nome_raw": "Lasanha Quatro Queijos Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Rondelli de Ricota Defumada com Nozes",
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Salada Natalina",
           "nome_raw": "Salada Natalina Unid",
           "qtd": 1.0,
           "unidade": "Unid.",
-          "qtd_fmt": "1 Unid."
+          "qtd_fmt": "1 Unid.",
+          "obs": ""
         },
         {
           "nome": "Cheese Cake de Frutas Vermelhas",
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Banoffee Doce de Leite e Banana Flambada",
           "nome_raw": "Banoffee Doce de Leite e Banana Flambada Kg",
           "qtd": 0.8,
           "unidade": "Kg",
-          "qtd_fmt": "800g"
+          "qtd_fmt": "800g",
+          "obs": ""
         }
       ]
     },
@@ -2329,14 +2530,16 @@
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Farofa de Banana da Terra",
           "nome_raw": "Farofa de Banana da Terra Kg",
           "qtd": 0.25,
           "unidade": "Kg",
-          "qtd_fmt": "250g"
+          "qtd_fmt": "250g",
+          "obs": ""
         }
       ]
     },
@@ -2358,7 +2561,8 @@
           "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
           "qtd": 3.0,
           "unidade": "Kg",
-          "qtd_fmt": "3 Kg"
+          "qtd_fmt": "3 Kg",
+          "obs": ""
         }
       ]
     },
@@ -2380,7 +2584,8 @@
           "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         }
       ]
     },
@@ -2402,21 +2607,24 @@
           "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
           "qtd": 1.3,
           "unidade": "Kg",
-          "qtd_fmt": "1,3 Kg"
+          "qtd_fmt": "1,3 Kg",
+          "obs": ""
         },
         {
           "nome": "Arroz com Amêndoa, Romã e Prosseco",
           "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         },
         {
           "nome": "Medalhão de Filé Mignon ao Molho Vinho",
           "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
           "qtd": 0.35,
           "unidade": "Kg",
-          "qtd_fmt": "350g"
+          "qtd_fmt": "350g",
+          "obs": ""
         }
       ]
     },
@@ -2438,14 +2646,16 @@
           "nome_raw": "Paleta de Cordeiro ao Molho de Hortelã Kg",
           "qtd": 1.0,
           "unidade": "Kg",
-          "qtd_fmt": "1 Kg"
+          "qtd_fmt": "1 Kg",
+          "obs": ""
         },
         {
           "nome": "Salpicão de Frango Defumado",
           "nome_raw": "Salpicão de Frango Defumado Kg",
           "qtd": 0.5,
           "unidade": "Kg",
-          "qtd_fmt": "500g"
+          "qtd_fmt": "500g",
+          "obs": ""
         }
       ]
     },
@@ -2467,7 +2677,8 @@
           "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 2.0,
           "unidade": "Kg",
-          "qtd_fmt": "2 Kg"
+          "qtd_fmt": "2 Kg",
+          "obs": ""
         }
       ]
     }

@@ -68,7 +68,10 @@
         <input type="search" id="searchInput" placeholder="Buscar cliente, prato ou código..." autocomplete="off" aria-label="Buscar cliente, prato ou código">
       </div>
 
-      <a href="#producaoPratos" class="jump-prod-btn">↓ SALDO POR PRATO</a>
+      <div class="export-bar">
+        <button type="button" class="export-btn" id="exportFilteredPdfBtn">📄 PDF PEDIDOS</button>
+        <a href="#producaoPratos" class="jump-prod-btn">↓ SALDO POR PRATO</a>
+      </div>
     </section>
 
     <div class="active-filter-banner" id="activeFilterBanner" hidden>
@@ -88,7 +91,7 @@
             <th scope="col" class="col-products">PRODUTOS</th>
             <th scope="col" class="col-tray">TRAVESSA</th>
             <th scope="col" class="col-obs">OBS</th>
-            <th scope="col" class="col-wa">WHATSAPP</th>
+            <th scope="col" class="col-wa">AÇÕES</th>
             <th scope="col" class="col-baixa">BAIXA</th>
           </tr>
         </thead>
@@ -107,7 +110,10 @@
           <span class="section-title">🔥 FALTA ENTREGAR POR PRATO <small>(clique no prato para filtrar pedidos acima)</small></span>
           <span class="chevron" id="prodChevron">▼</span>
         </button>
-        <button type="button" class="clear-dish-btn" id="clearDishBtn" hidden>✕ LIMPAR FILTRO DE PRATO</button>
+        <div class="prod-actions">
+          <button type="button" class="export-btn" id="exportProdPdfBtn">📄 PDF SALDO POR PRATO</button>
+          <button type="button" class="clear-dish-btn" id="clearDishBtn" hidden>✕ LIMPAR FILTRO</button>
+        </div>
       </div>
       <div class="dish-grid" id="dishGrid"></div>
     </section>
@@ -118,6 +124,9 @@
     <button type="button" class="refresh-btn" id="manualRefreshBtn">↻ ATUALIZAR AGORA</button>
   </footer>
 
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

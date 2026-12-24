@@ -28,7 +28,369 @@
     activeFilterText: document.getElementById('activeFilterText'),
     bannerClearBtn: document.getElementById('bannerClearBtn'),
     manualRefreshBtn: document.getElementById('manualRefreshBtn'),
+    exportFilteredPdfBtn: document.getElementById('exportFilteredPdfBtn'),
+    exportProdPdfBtn: document.getElementById('exportProdPdfBtn'),
+    toast: document.getElementById('toast'),
   };
+
+  let cachedLogoDataUrl = null;
+  let toastTimer = null;
+
+  function showToast(msg) {
+    if (!els.toast) return;
+    els.toast.textContent = msg;
+    els.toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      els.toast.hidden = true;
+    }, 2600);
+  }
+
+  async function getLogoDataUrl() {
+    if (cachedLogoDataUrl) return cachedLogoDataUrl;
+    try {
+      const resp = await fetch('logo-emporio.png');
+      const blob = await resp.blob();
+      cachedLogoDataUrl = await new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onloadend = () => resolve(reader.result);
+        reader.readAsDataURL(blob);
+      });
+    } catch (_) {
+      cachedLogoDataUrl = null;
+    }
+    return cachedLogoDataUrl;
+  }
+
+  function slugify(str) {
+    return String(str || 'pedido')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-zA-Z0-9]+/g, '_')
+      .replace(/^_+|_+$/g, '')
+      .slice(0, 40);
+  }
+
+  function formatTravessaText(raw) {
+    const t = (raw || '').trim().toUpperCase();
+    if (t === 'SIM' || t === 'S' || t.includes('PROPRIA') || t.includes('PRÓPRIA')) return 'TRAVESSA PROPRIA';
+    if (t === 'NAO' || t === 'NÃO' || t === 'N' || t.includes('DESC')) return 'DESCARTAVEL';
+    return t && t !== '-' ? raw : 'A CONFIRMAR';
+  }
+
+  async function saveOrSharePdf(doc, filename, title) {
+    const blob = doc.output('blob');
+    try {
+      const file = new File([blob], filename, { type: 'application/pdf' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file], title });
+        return;
+      }
+    } catch (err) {
+      if (err && err.name === 'AbortError') return;
+    }
+    doc.save(filename);
+    showToast(`PDF gerado: ${filename}`);
+  }
+
+  function getFilteredOrders(eventOrders) {
+    const query = normalizeText(state.search.trim());
+    return eventOrders.filter((o) => {
+      if (state.statusFilter !== 'ALL' && o.status !== state.statusFilter) return false;
+      if (state.dishFilter) {
+        const hasDish = (o.produtos || []).some((p) => p.nome === state.dishFilter);
+        if (!hasDish) return false;
+      }
+      if (query) {
+        const hay = normalizeText(
+          `${o.cliente} ${o.code} ${o.obs} ${(o.produtos || []).map((p) => p.nome).join(' ')}`
+        );
+        if (!hay.includes(query)) return false;
+      }
+      return true;
+    });
+  }
+
+  function getProductionSummary(eventOrders) {
+    const pendentes = eventOrders.filter((o) => o.status === 'PENDENTE');
+    const map = new Map();
+    for (const o of pendentes) {
+      for (const p of o.produtos || []) {
+        const key = p.nome;
+        if (!map.has(key)) {
+          map.set(key, { nome: p.nome, total: 0, unidade: p.unidade, pedidos: 0 });
+        }
+        const entry = map.get(key);
+        entry.total += Number(p.qtd || 0);
+        entry.pedidos += 1;
+      }
+    }
+    return Array.from(map.values()).sort((a, b) => b.pedidos - a.pedidos || b.total - a.total);
+  }
+
+  async function exportSingleOrderPdf(order) {
+    if (!window.jspdf?.jsPDF) {
+      showToast('Biblioteca PDF carregando, tente novamente.');
+      return;
+    }
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+    const logo = await getLogoDataUrl();
+
+    // Header
+    doc.setFillColor(37, 38, 32);
+    doc.rect(0, 0, 210, 32, 'F');
+    if (logo) {
+      doc.addImage(logo, 'PNG', 12, 5, 42, 16.5);
+    }
+    doc.setTextColor(246, 239, 164);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(16);
+    doc.text('FICHA DE PEDIDO · NATAL 2026', 60, 14);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9.5);
+    doc.setTextColor(235, 232, 220);
+    doc.text(`Empório Gastronômico Londrina · Gerado em ${new Date().toLocaleString('pt-BR')}`, 60, 21);
+
+    // Client & Meta card
+    let y = 42;
+    doc.setDrawColor(190, 185, 165);
+    doc.setFillColor(248, 246, 234);
+    doc.roundedRect(12, y - 6, 186, 36, 3, 3, 'FD');
+
+    doc.setTextColor(37, 38, 32);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(14);
+    doc.text(order.cliente, 17, y + 2);
+
+    doc.setFontSize(10);
+    doc.setTextColor(90, 88, 76);
+    doc.text(`Pedido #${order.code}  ·  ${order.data_evento}  ·  ${order.tipo_retirada}`, 17, y + 9);
+
+    doc.setFont('helvetica', 'bold');
+    doc.setTextColor(37, 38, 32);
+    doc.text(`Situação: ${order.status}`, 17, y + 17);
+    doc.text(`Horário Agendado: ${order.horario_agendado || '--:--'}`, 80, y + 17);
+    doc.text(`Travessa: ${formatTravessaText(order.travessa_propria)}`, 140, y + 17);
+
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9.5);
+    doc.text(`Obs: ${order.obs || '-'}`, 17, y + 24);
+    if (order.horario_baixa) {
+      doc.text(`Baixa no caixa: ${order.horario_baixa}`, 140, y + 24);
+    }
+
+    // Products table
+    y += 42;
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(11);
+    doc.setTextColor(37, 38, 32);
+    doc.text('PRATOS DO PEDIDO', 12, y);
+    y += 5;
+
+    doc.setFillColor(62, 65, 55);
+    doc.rect(12, y, 186, 8, 'F');
+    doc.setTextColor(255, 252, 213);
+    doc.setFontSize(9.5);
+    doc.text('QTD / PESO', 16, y + 5.5);
+    doc.text('PRODUTO', 52, y + 5.5);
+    y += 12;
+
+    doc.setTextColor(30, 30, 30);
+    for (const p of order.produtos || []) {
+      if (y > 272) {
+        doc.addPage();
+        y = 20;
+      }
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(10.5);
+      doc.text(String(p.qtd_fmt), 16, y);
+
+      doc.setFont('helvetica', 'normal');
+      const lines = doc.splitTextToSize(p.nome, 140);
+      doc.text(lines, 52, y);
+      y += lines.length * 5.2;
+
+      if (p.obs) {
+        doc.setFont('helvetica', 'italic');
+        doc.setFontSize(9);
+        doc.setTextColor(140, 80, 10);
+        const obsLines = doc.splitTextToSize(`Obs. cozinha: ${p.obs}`, 140);
+        doc.text(obsLines, 52, y);
+        y += obsLines.length * 4.5;
+        doc.setTextColor(30, 30, 30);
+      }
+
+      doc.setDrawColor(230, 226, 215);
+      doc.line(12, y + 1, 198, y + 1);
+      y += 6;
+    }
+
+    // Footer
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8.5);
+    doc.setTextColor(120, 118, 108);
+    doc.text('Empório Gastronômico · Mercado Municipal Shangri-Lá · Londrina - PR', 12, 287);
+
+    const filename = `Pedido_${order.code}_${slugify(order.cliente)}.pdf`;
+    await saveOrSharePdf(doc, filename, `Pedido ${order.code} - ${order.cliente}`);
+  }
+
+  async function exportFilteredListPdf() {
+    if (!window.jspdf?.jsPDF) {
+      showToast('Biblioteca PDF carregando, tente novamente.');
+      return;
+    }
+    const eventOrders = getEventOrders();
+    const filtered = getFilteredOrders(eventOrders);
+    if (!filtered.length) {
+      showToast('Nenhum pedido filtrado para exportar.');
+      return;
+    }
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+    const logo = await getLogoDataUrl();
+
+    const drawHeader = () => {
+      doc.setFillColor(37, 38, 32);
+      doc.rect(0, 0, 210, 26, 'F');
+      if (logo) doc.addImage(logo, 'PNG', 10, 4, 34, 13.5);
+      doc.setTextColor(246, 239, 164);
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(13.5);
+      const filtroTxt = [
+        state.eventFilter === 'ALL' ? 'Todos' : state.eventFilter,
+        state.statusFilter,
+        state.dishFilter ? `Prato: ${state.dishFilter}` : '',
+      ].filter(Boolean).join(' · ');
+      doc.text('LISTA DE PEDIDOS · EMPÓRIO GASTRONÔMICO', 50, 11);
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(8.8);
+      doc.setTextColor(235, 232, 220);
+      doc.text(`${filtroTxt} (${filtered.length} pedidos) · ${new Date().toLocaleString('pt-BR')}`, 50, 18);
+    };
+
+    drawHeader();
+    let y = 34;
+
+    for (const o of filtered) {
+      const prodLinesCount = (o.produtos || []).length;
+      const neededHeight = 16 + prodLinesCount * 5.2;
+      if (y + neededHeight > 282) {
+        doc.addPage();
+        drawHeader();
+        y = 34;
+      }
+
+      doc.setFillColor(248, 246, 234);
+      doc.setDrawColor(210, 205, 190);
+      doc.roundedRect(10, y - 4, 190, neededHeight, 2, 2, 'FD');
+
+      doc.setFont('helvetica', 'bold');
+      doc.setFontSize(10.5);
+      doc.setTextColor(37, 38, 32);
+      doc.text(`${o.horario_agendado || '--:--'}  |  ${o.cliente} (#${o.code})`, 14, y + 1.5);
+
+      doc.setFontSize(8.5);
+      doc.setTextColor(90, 88, 76);
+      doc.text(`${o.status} · Travessa: ${formatTravessaText(o.travessa_propria)} · ${o.obs || ''}`, 14, y + 6.5);
+
+      let py = y + 11.5;
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(9.2);
+      doc.setTextColor(30, 30, 30);
+      for (const p of o.produtos || []) {
+        const txt = `• ${p.qtd_fmt} — ${p.nome}${p.obs ? ` [${p.obs}]` : ''}`;
+        doc.text(doc.splitTextToSize(txt, 180)[0], 16, py);
+        py += 4.9;
+      }
+
+      y += neededHeight + 4;
+    }
+
+    const suffix = state.dishFilter ? slugify(state.dishFilter) : slugify(state.statusFilter);
+    const filename = `Pedidos_Natal_${suffix}.pdf`;
+    await saveOrSharePdf(doc, filename, `Pedidos Natal - ${suffix}`);
+  }
+
+  async function exportProductionPdf() {
+    if (!window.jspdf?.jsPDF) {
+      showToast('Biblioteca PDF carregando, tente novamente.');
+      return;
+    }
+    const items = getProductionSummary(getEventOrders());
+    if (!items.length) {
+      showToast('Nenhum prato pendente para exportar.');
+      return;
+    }
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+    const logo = await getLogoDataUrl();
+
+    doc.setFillColor(37, 38, 32);
+    doc.rect(0, 0, 210, 26, 'F');
+    if (logo) doc.addImage(logo, 'PNG', 10, 4, 34, 13.5);
+    doc.setTextColor(246, 239, 164);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(13.5);
+    doc.text('FALTA ENTREGAR POR PRATO · COZINHA', 50, 11);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8.8);
+    doc.setTextColor(235, 232, 220);
+    doc.text(`Aba: ${state.eventFilter} · Gerado em ${new Date().toLocaleString('pt-BR')}`, 50, 18);
+
+    let y = 34;
+    doc.setFillColor(62, 65, 55);
+    doc.rect(10, y, 190, 8, 'F');
+    doc.setTextColor(255, 252, 213);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(9.5);
+    doc.text('PRATO', 14, y + 5.5);
+    doc.text('TOTAL FALTANDO', 142, y + 5.5);
+    doc.text('PEDIDOS', 180, y + 5.5);
+    y += 12;
+
+    doc.setTextColor(30, 30, 30);
+    for (const item of items) {
+      if (y > 280) {
+        doc.addPage();
+        y = 20;
+      }
+      doc.setFont('helvetica', 'normal');
+      doc.setFontSize(10);
+      doc.text(doc.splitTextToSize(item.nome, 122)[0], 14, y);
+      doc.setFont('helvetica', 'bold');
+      doc.text(formatAggQty(item.total, item.unidade), 142, y);
+      doc.setFont('helvetica', 'normal');
+      doc.text(String(item.pedidos), 185, y);
+
+      doc.setDrawColor(230, 226, 215);
+      doc.line(10, y + 2, 200, y + 2);
+      y += 7;
+    }
+
+    const filename = `Falta_Entregar_Por_Prato_${slugify(state.eventFilter)}.pdf`;
+    await saveOrSharePdf(doc, filename, 'Falta Entregar por Prato - Cozinha');
+  }
+
+  function copyOrderText(order) {
+    const lines = [
+      `*EMPÓRIO GASTRONÔMICO · PEDIDO #${order.code}*`,
+      `Cliente: ${order.cliente}`,
+      `Situação: ${order.status} | Horário: ${order.horario_agendado || '--:--'}`,
+      `Travessa: ${formatTravessaText(order.travessa_propria)}`,
+      '',
+      '*Pratos:*',
+      ...(order.produtos || []).map((p) => `• ${p.qtd_fmt} — ${p.nome}${p.obs ? ` (${p.obs})` : ''}`),
+    ];
+    if (order.obs) lines.push('', `Obs: ${order.obs}`);
+    const text = lines.join('\n');
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(text).then(() => showToast(`Pedido #${order.code} copiado!`));
+    } else {
+      showToast('Copie o pedido pelo botão PDF.');
+    }
+  }
 
   function pad2(n) {
     return String(n).padStart(2, '0');
@@ -93,22 +455,7 @@
   }
 
   function renderProductionSummary(eventOrders) {
-    const pendentes = eventOrders.filter((o) => o.status === 'PENDENTE');
-    const map = new Map();
-
-    for (const o of pendentes) {
-      for (const p of o.produtos || []) {
-        const key = p.nome;
-        if (!map.has(key)) {
-          map.set(key, { nome: p.nome, total: 0, unidade: p.unidade, pedidos: 0 });
-        }
-        const entry = map.get(key);
-        entry.total += Number(p.qtd || 0);
-        entry.pedidos += 1;
-      }
-    }
-
-    const items = Array.from(map.values()).sort((a, b) => b.pedidos - a.pedidos || b.total - a.total);
+    const items = getProductionSummary(eventOrders);
 
     if (!items.length) {
       els.dishGrid.innerHTML = '<div class="empty-state">🎉 Todos os pratos desta aba já foram entregues!</div>';
@@ -134,22 +481,7 @@
   }
 
   function renderTable(eventOrders) {
-    const query = normalizeText(state.search.trim());
-
-    const filtered = eventOrders.filter((o) => {
-      if (state.statusFilter !== 'ALL' && o.status !== state.statusFilter) return false;
-      if (state.dishFilter) {
-        const hasDish = (o.produtos || []).some((p) => p.nome === state.dishFilter);
-        if (!hasDish) return false;
-      }
-      if (query) {
-        const hay = normalizeText(
-          `${o.cliente} ${o.code} ${o.obs} ${(o.produtos || []).map((p) => p.nome).join(' ')}`
-        );
-        if (!hay.includes(query)) return false;
-      }
-      return true;
-    });
+    const filtered = getFilteredOrders(eventOrders);
 
     if (state.dishFilter) {
       els.activeFilterBanner.hidden = false;
@@ -187,10 +519,11 @@
         const prodHtml = (o.produtos || [])
           .map((p) => {
             const hl = state.dishFilter && p.nome === state.dishFilter ? 'highlight' : '';
+            const obsNote = p.obs ? `<span class="prod-obs-note">⚠ ${escapeHtml(p.obs)}</span>` : '';
             return `
               <li class="product-item ${hl}">
                 <span class="qty-pill">${escapeHtml(p.qtd_fmt)}</span>
-                <span>${escapeHtml(p.nome)}</span>
+                <span>${escapeHtml(p.nome)}${obsNote}</span>
               </li>
             `;
           })
@@ -233,11 +566,15 @@
               <span class="obs-text">${escapeHtml(o.obs || '-')}</span>
             </td>
             <td class="cell-wa">
-              ${
-                waLink
-                  ? `<a class="wa-btn" href="${waLink}" target="_blank" rel="noopener noreferrer">💬 Conversar</a>`
-                  : '<span class="obs-text">-</span>'
-              }
+              <div class="action-btns">
+                ${
+                  waLink
+                    ? `<a class="wa-btn" href="${waLink}" target="_blank" rel="noopener noreferrer">💬 Whats</a>`
+                    : ''
+                }
+                <button type="button" class="row-pdf-btn" data-pdf-code="${escapeHtml(o.code)}" title="Exportar pedido em PDF">📄 PDF</button>
+                <button type="button" class="row-copy-btn" data-copy-code="${escapeHtml(o.code)}" title="Copiar texto do pedido">📋</button>
+              </div>
             </td>
             <td class="cell-baixa">
               <span class="baixa-time ${baixaEmpty}">${escapeHtml(baixaText)}</span>
@@ -327,6 +664,25 @@
     els.lastSync.textContent = 'ATUALIZANDO...';
     loadData();
   });
+
+  els.ordersBody.addEventListener('click', (e) => {
+    const pdfBtn = e.target.closest('[data-pdf-code]');
+    if (pdfBtn) {
+      const code = pdfBtn.dataset.pdfCode;
+      const order = state.orders.find((o) => o.code === code);
+      if (order) exportSingleOrderPdf(order);
+      return;
+    }
+    const copyBtn = e.target.closest('[data-copy-code]');
+    if (copyBtn) {
+      const code = copyBtn.dataset.copyCode;
+      const order = state.orders.find((o) => o.code === code);
+      if (order) copyOrderText(order);
+    }
+  });
+
+  els.exportFilteredPdfBtn?.addEventListener('click', exportFilteredListPdf);
+  els.exportProdPdfBtn?.addEventListener('click', exportProductionPdf);
 
   updateClock();
   setInterval(updateClock, 1000);
