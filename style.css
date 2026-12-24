@@ -288,6 +288,22 @@ html, body {
   display: none;
 }
 
+.dish-cat-header {
+  grid-column: 1 / -1;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--amber);
+  border-bottom: 1px solid var(--amber-dim);
+  padding: 6px 2px 3px;
+  margin-top: 6px;
+}
+
+.dish-cat-header:first-child {
+  margin-top: 0;
+}
+
 .dish-chip {
   background: linear-gradient(180deg, #22201d 0%, #191815 49%, #090908 50%, #171614 51%, #1d1c19 100%);
   border: 1px solid var(--border-flap);

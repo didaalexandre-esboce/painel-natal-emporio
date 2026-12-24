@@ -111,6 +111,92 @@
     });
   }
 
+  const MENU_ORDER = [
+    {
+      cat: 'ENTRADAS',
+      items: [
+        'queijo brie com castanhas e mel',
+        'folheado de brie',
+        'tabua de queijos e frios',
+        'burrata ao molho pesto',
+        'carpaccio com molho de alcaparras',
+      ],
+    },
+    {
+      cat: 'ACOMPANHAMENTOS',
+      items: [
+        'arroz com amendoa, roma e prosseco',
+        'arroz com bacalhau, cebola crispy',
+        'arroz com pato desfiado',
+        'farofa natalina',
+        'farofa de banana da terra',
+        'salpicao de frango defumado',
+        'salada caesar',
+        'salada natalina',
+      ],
+    },
+    {
+      cat: 'CARNES E PEIXE',
+      items: [
+        'peru natalino recheado',
+        'tender glaceado',
+        'paleta de cordeiro',
+        'pernil',
+        'lombo recheado',
+        'medalhao de file mignon ao molho gorgonzola',
+        'medalhao de file mignon ao molho vinho',
+        'congrio grelhado',
+      ],
+    },
+    {
+      cat: 'MASSAS RECHEADAS',
+      items: [
+        'tortelli de damasco',
+        'conchiglione de figo',
+        'tortelli de cabotia',
+        'rondelli de ricota defumada',
+        'lasanha quatro queijos',
+        'rondelli tradicional',
+      ],
+    },
+    {
+      cat: 'TORTAS',
+      items: [
+        'torta de palmito',
+        'torta de pamito',
+        'torta de frango',
+        'torta de camarao',
+        'torta de bacalhau',
+      ],
+    },
+    {
+      cat: 'SOBREMESAS',
+      items: [
+        'tiramisu',
+        'banoffee',
+        'cheese cake de frutas vermelhas',
+        'cheesecake de frutas vermelhas',
+        'petit gateau',
+      ],
+    },
+  ];
+
+  function getMenuOrderMeta(nome) {
+    const n = normalizeText(nome);
+    for (let c = 0; c < MENU_ORDER.length; c++) {
+      const group = MENU_ORDER[c];
+      for (let i = 0; i < group.items.length; i++) {
+        const key = group.items[i];
+        if (key === 'pernil') {
+          if (n === 'pernil' || n.startsWith('pernil ')) return { catIdx: c, itemIdx: i, cat: group.cat };
+        } else if (n.includes(key)) {
+          return { catIdx: c, itemIdx: i, cat: group.cat };
+        }
+      }
+    }
+    return { catIdx: MENU_ORDER.length, itemIdx: 999, cat: 'OUTROS / EXTRAS' };
+  }
+
   function getProductionSummary(eventOrders) {
     const pendentes = eventOrders.filter((o) => o.status === 'PENDENTE');
     const map = new Map();
@@ -118,14 +204,25 @@
       for (const p of o.produtos || []) {
         const key = p.nome;
         if (!map.has(key)) {
-          map.set(key, { nome: p.nome, total: 0, unidade: p.unidade, pedidos: 0 });
+          const meta = getMenuOrderMeta(p.nome);
+          map.set(key, {
+            nome: p.nome,
+            total: 0,
+            unidade: p.unidade,
+            pedidos: 0,
+            cat: meta.cat,
+            catIdx: meta.catIdx,
+            itemIdx: meta.itemIdx,
+          });
         }
         const entry = map.get(key);
         entry.total += Number(p.qtd || 0);
         entry.pedidos += 1;
       }
     }
-    return Array.from(map.values()).sort((a, b) => b.pedidos - a.pedidos || b.total - a.total);
+    return Array.from(map.values()).sort(
+      (a, b) => a.catIdx - b.catIdx || a.itemIdx - b.itemIdx || a.nome.localeCompare(b.nome, 'pt-BR')
+    );
   }
 
   async function exportSingleOrderPdf(order) {
@@ -339,34 +436,49 @@
     doc.setTextColor(235, 232, 220);
     doc.text(`Aba: ${state.eventFilter} · Gerado em ${new Date().toLocaleString('pt-BR')}`, 50, 18);
 
-    let y = 34;
+    let y = 31;
     doc.setFillColor(62, 65, 55);
-    doc.rect(10, y, 190, 8, 'F');
+    doc.rect(10, y, 190, 7, 'F');
     doc.setTextColor(255, 252, 213);
     doc.setFont('helvetica', 'bold');
-    doc.setFontSize(9.5);
-    doc.text('PRATO', 14, y + 5.5);
-    doc.text('TOTAL FALTANDO', 142, y + 5.5);
-    doc.text('PEDIDOS', 180, y + 5.5);
-    y += 12;
+    doc.setFontSize(8.8);
+    doc.text('PRATO (ORDEM DO CARDÁPIO)', 14, y + 4.8);
+    doc.text('TOTAL FALTANDO', 142, y + 4.8);
+    doc.text('PEDIDOS', 180, y + 4.8);
+    y += 10;
 
-    doc.setTextColor(30, 30, 30);
+    let currentCat = '';
     for (const item of items) {
-      if (y > 280) {
-        doc.addPage();
-        y = 20;
+      if (item.cat !== currentCat) {
+        if (y > 278) {
+          doc.addPage();
+          y = 18;
+        }
+        currentCat = item.cat;
+        doc.setFillColor(240, 236, 218);
+        doc.rect(10, y - 3.8, 190, 5.4, 'F');
+        doc.setFont('helvetica', 'bold');
+        doc.setFontSize(8.2);
+        doc.setTextColor(62, 65, 55);
+        doc.text(currentCat, 14, y);
+        y += 5.4;
       }
+      if (y > 284) {
+        doc.addPage();
+        y = 18;
+      }
+      doc.setTextColor(30, 30, 30);
       doc.setFont('helvetica', 'normal');
-      doc.setFontSize(10);
-      doc.text(doc.splitTextToSize(item.nome, 122)[0], 14, y);
+      doc.setFontSize(8.8);
+      doc.text(doc.splitTextToSize(item.nome, 124)[0], 14, y);
       doc.setFont('helvetica', 'bold');
       doc.text(formatAggQty(item.total, item.unidade), 142, y);
       doc.setFont('helvetica', 'normal');
       doc.text(String(item.pedidos), 185, y);
 
-      doc.setDrawColor(230, 226, 215);
-      doc.line(10, y + 2, 200, y + 2);
-      y += 7;
+      doc.setDrawColor(232, 228, 218);
+      doc.line(10, y + 1.5, 200, y + 1.5);
+      y += 5.2;
     }
 
     const filename = `Falta_Entregar_Por_Prato_${slugify(state.eventFilter)}.pdf`;
@@ -462,20 +574,25 @@
       return;
     }
 
-    els.dishGrid.innerHTML = items
-      .map((item) => {
-        const isActive = state.dishFilter === item.nome;
-        return `
-          <button type="button" class="dish-chip ${isActive ? 'active' : ''}" data-dish="${escapeHtml(item.nome)}">
-            <span class="dish-chip-name">${escapeHtml(item.nome)}</span>
-            <span class="dish-chip-qty">
-              ${escapeHtml(formatAggQty(item.total, item.unidade))}
-              <span class="dish-chip-sub">${item.pedidos} ${item.pedidos === 1 ? 'ped.' : 'peds.'}</span>
-            </span>
-          </button>
-        `;
-      })
-      .join('');
+    let html = '';
+    let lastCat = '';
+    for (const item of items) {
+      if (item.cat !== lastCat) {
+        lastCat = item.cat;
+        html += `<div class="dish-cat-header">${escapeHtml(lastCat)}</div>`;
+      }
+      const isActive = state.dishFilter === item.nome;
+      html += `
+        <button type="button" class="dish-chip ${isActive ? 'active' : ''}" data-dish="${escapeHtml(item.nome)}">
+          <span class="dish-chip-name">${escapeHtml(item.nome)}</span>
+          <span class="dish-chip-qty">
+            ${escapeHtml(formatAggQty(item.total, item.unidade))}
+            <span class="dish-chip-sub">${item.pedidos} ${item.pedidos === 1 ? 'ped.' : 'peds.'}</span>
+          </span>
+        </button>
+      `;
+    }
+    els.dishGrid.innerHTML = html;
 
     els.clearDishBtn.hidden = !state.dishFilter;
   }
