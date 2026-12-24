@@ -519,11 +519,12 @@
         const prodHtml = (o.produtos || [])
           .map((p) => {
             const hl = state.dishFilter && p.nome === state.dishFilter ? 'highlight' : '';
+            const travDish = p.travessa_propria ? '<span class="dish-tray-tag">🍽️ TRAV. PRÓPRIA</span>' : '';
             const obsNote = p.obs ? `<span class="prod-obs-note">⚠ ${escapeHtml(p.obs)}</span>` : '';
             return `
               <li class="product-item ${hl}">
                 <span class="qty-pill">${escapeHtml(p.qtd_fmt)}</span>
-                <span>${escapeHtml(p.nome)}${obsNote}</span>
+                <span>${escapeHtml(p.nome)} ${travDish}${obsNote}</span>
               </li>
             `;
           })
@@ -534,7 +535,7 @@
         let travessaLabel = '⏳ A CONFIRMAR';
         if (travRaw === 'SIM' || travRaw === 'S' || travRaw.includes('PROPRIA') || travRaw.includes('PRÓPRIA')) {
           travessaClass = 'propria';
-          travessaLabel = '🍽️ TRAVESSA PRÓPRIA';
+          travessaLabel = o.travessa_detalhe ? `🍽️ ${o.travessa_detalhe}` : '🍽️ TRAVESSA PRÓPRIA';
         } else if (travRaw === 'NAO' || travRaw === 'NÃO' || travRaw === 'N' || travRaw.includes('DESC')) {
           travessaClass = 'descartavel';
           travessaLabel = '📦 DESCARTÁVEL';

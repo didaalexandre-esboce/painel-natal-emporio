@@ -702,6 +702,19 @@ tbody td, tbody th {
   font-style: italic;
 }
 
+.dish-tray-tag {
+  display: inline-block;
+  margin-left: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--cyan);
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  padding: 1px 5px;
+  border-radius: 4px;
+  vertical-align: middle;
+}
+
 .toast {
   position: fixed;
   bottom: 20px;
