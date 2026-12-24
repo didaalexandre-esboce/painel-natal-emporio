@@ -1,215 +1,9 @@
 {
-  "updated_at": "24/12/2026 16:33",
-  "updated_iso": "2026-12-24T16:33:08",
+  "updated_at": "24/12/2026 17:32",
+  "updated_iso": "2026-12-24T17:32:55",
   "source_fetched_at": "2026-12-24T04:58:00-03:00",
   "total_orders": 66,
   "orders": [
-    {
-      "code": "0020-C",
-      "uid": "74E57F7B-724C-47C1-990E-DB05223FD9E5",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "13:00",
-      "horario_baixa": "",
-      "cliente": "Kelly Cristina Bombonatto",
-      "whatsapp": "5543999294791",
-      "travessa_propria": "SIM",
-      "travessa_detalhe": "2 TRAVESSAS",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Salpicão de Frango Defumado",
-          "nome_raw": "Salpicão de Frango Defumado Kg",
-          "qtd": 1.5,
-          "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Conchiglione de Figo com Queijo Gouda",
-          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
-          "qtd": 2.0,
-          "unidade": "Kg",
-          "qtd_fmt": "2 Kg",
-          "obs": "",
-          "travessa_propria": true
-        }
-      ]
-    },
-    {
-      "code": "0070-C",
-      "uid": "0A095C9D-7E47-46CB-9DD9-2959539A5991",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "16:00",
-      "horario_baixa": "",
-      "cliente": "Barbara Alves Takahachi",
-      "whatsapp": "5543999832640",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Conchiglione de Figo com Queijo Gouda",
-          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Arroz com Bacalhau, Cebola Crispy e Lentilha",
-          "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0029-C",
-      "uid": "F871A3BC-AE86-419D-92A9-23A271F8D4B7",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "16:30",
-      "horario_baixa": "",
-      "cliente": "Carlos Franklin",
-      "whatsapp": "5544998494983",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Folheado de Brie com Castanhas e Mel",
-          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
-          "qtd": 0.65,
-          "unidade": "Kg",
-          "qtd_fmt": "650g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Farofa de Banana da Terra",
-          "nome_raw": "Farofa de Banana da Terra Kg",
-          "qtd": 0.25,
-          "unidade": "Kg",
-          "qtd_fmt": "250g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0057-C",
-      "uid": "8CAF4A96-1621-40DE-9095-9049C1A900D8",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "17:00",
-      "horario_baixa": "",
-      "cliente": "Ana Maria Emrich Dos Santos",
-      "whatsapp": "5543996010601",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12",
-      "produtos": [
-        {
-          "nome": "Pernil",
-          "nome_raw": "Pernil Kg",
-          "qtd": 1.8,
-          "unidade": "Kg",
-          "qtd_fmt": "1,8 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0063-C",
-      "uid": "F61945B4-7D4B-4062-B6EC-74F28BD7292F",
-      "status": "PENDENTE",
-      "data_evento": "24/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "17:00",
-      "horario_baixa": "",
-      "cliente": "Andréa Alvares",
-      "whatsapp": "5543999126677",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "24/12 · ⚠ DIVIDIR EM 3 PORÇÕES (exceto Rondelli e molho vermelho)",
-      "produtos": [
-        {
-          "nome": "Salpicão de Frango Defumado",
-          "nome_raw": "Salpicão de Frango Defumado Kg",
-          "qtd": 1.5,
-          "unidade": "Kg",
-          "qtd_fmt": "1,5 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Salada Natalina",
-          "nome_raw": "Salada Natalina Unid",
-          "qtd": 2.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "2 Unid.",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Tortelli de Damasco com Queijo Brie",
-          "nome_raw": "Tortelli de Damasco com Queijo Brie Kg",
-          "qtd": 2.5,
-          "unidade": "Kg",
-          "qtd_fmt": "2,5 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Vinho",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
-          "qtd": 2.5,
-          "unidade": "Kg",
-          "qtd_fmt": "2,5 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Rondelli Tradicional",
-          "nome_raw": "Rondelli Tradicional KG",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
     {
       "code": "0084-C",
       "uid": "59DB002E-8E90-45C8-AEB7-7BD1BFF4764E",
@@ -1501,6 +1295,40 @@
       ]
     },
     {
+      "code": "0020-C",
+      "uid": "74E57F7B-724C-47C1-990E-DB05223FD9E5",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "13:00",
+      "horario_baixa": "17:10",
+      "cliente": "Kelly Cristina Bombonatto",
+      "whatsapp": "5543999294791",
+      "travessa_propria": "SIM",
+      "travessa_detalhe": "2 TRAVESSAS",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Salpicão de Frango Defumado",
+          "nome_raw": "Salpicão de Frango Defumado Kg",
+          "qtd": 1.5,
+          "unidade": "Kg",
+          "qtd_fmt": "1,5 Kg",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Conchiglione de Figo com Queijo Gouda",
+          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
+          "qtd": 2.0,
+          "unidade": "Kg",
+          "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": true
+        }
+      ]
+    },
+    {
       "code": "0062-C",
       "uid": "53CB7656-A5EE-422A-A08E-B44D694B40E4",
       "status": "ENTREGUE",
@@ -2390,6 +2218,40 @@
       ]
     },
     {
+      "code": "0070-C",
+      "uid": "0A095C9D-7E47-46CB-9DD9-2959539A5991",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "16:00",
+      "horario_baixa": "16:34",
+      "cliente": "Barbara Alves Takahachi",
+      "whatsapp": "5543999832640",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Conchiglione de Figo com Queijo Gouda",
+          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Arroz com Bacalhau, Cebola Crispy e Lentilha",
+          "nome_raw": "Arroz com Bacalhau, Cebola Crispy e Lentilha Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0024-C",
       "uid": "10C2E2B0-C024-48D3-8CD3-9123878BB202",
       "status": "ENTREGUE",
@@ -2883,6 +2745,58 @@
       ]
     },
     {
+      "code": "0029-C",
+      "uid": "F871A3BC-AE86-419D-92A9-23A271F8D4B7",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "16:30",
+      "horario_baixa": "16:36",
+      "cliente": "Carlos Franklin",
+      "whatsapp": "5544998494983",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Folheado de Brie com Castanhas e Mel",
+          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
+          "qtd": 0.65,
+          "unidade": "Kg",
+          "qtd_fmt": "650g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Farofa de Banana da Terra",
+          "nome_raw": "Farofa de Banana da Terra Kg",
+          "qtd": 0.25,
+          "unidade": "Kg",
+          "qtd_fmt": "250g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0053-C",
       "uid": "AF882B09-432B-45A9-8DF1-9C18D2034336",
       "status": "ENTREGUE",
@@ -2929,6 +2843,92 @@
           "qtd": 0.8,
           "unidade": "Kg",
           "qtd_fmt": "800g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0057-C",
+      "uid": "8CAF4A96-1621-40DE-9095-9049C1A900D8",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "17:00",
+      "horario_baixa": "16:56",
+      "cliente": "Ana Maria Emrich Dos Santos",
+      "whatsapp": "5543996010601",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12",
+      "produtos": [
+        {
+          "nome": "Pernil",
+          "nome_raw": "Pernil Kg",
+          "qtd": 1.8,
+          "unidade": "Kg",
+          "qtd_fmt": "1,8 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0063-C",
+      "uid": "F61945B4-7D4B-4062-B6EC-74F28BD7292F",
+      "status": "ENTREGUE",
+      "data_evento": "24/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "17:00",
+      "horario_baixa": "16:46",
+      "cliente": "Andréa Alvares",
+      "whatsapp": "5543999126677",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "24/12 · ⚠ DIVIDIR EM 3 PORÇÕES (exceto Rondelli e molho vermelho)",
+      "produtos": [
+        {
+          "nome": "Salpicão de Frango Defumado",
+          "nome_raw": "Salpicão de Frango Defumado Kg",
+          "qtd": 1.5,
+          "unidade": "Kg",
+          "qtd_fmt": "1,5 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Salada Natalina",
+          "nome_raw": "Salada Natalina Unid",
+          "qtd": 2.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "2 Unid.",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Tortelli de Damasco com Queijo Brie",
+          "nome_raw": "Tortelli de Damasco com Queijo Brie Kg",
+          "qtd": 2.5,
+          "unidade": "Kg",
+          "qtd_fmt": "2,5 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Vinho",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
+          "qtd": 2.5,
+          "unidade": "Kg",
+          "qtd_fmt": "2,5 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Rondelli Tradicional",
+          "nome_raw": "Rondelli Tradicional KG",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
           "obs": "",
           "travessa_propria": false
         }
