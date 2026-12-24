@@ -13,18 +13,10 @@
   <header class="board-header">
     <div class="header-top">
       <div class="brand-block">
-        <div class="airport-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 11h18"/>
-            <path d="M5 11a7 7 0 0 1 14 0"/>
-            <path d="M12 4V2"/>
-            <path d="M2 15h20"/>
-            <path d="M4 19h16"/>
-          </svg>
-        </div>
+        <img src="logo-emporio.png" alt="Empório Gastronômico" class="brand-logo" width="120" height="47">
         <div>
-          <p class="eyebrow">EMPÓRIO GASTRONÔMICO · COZINHA</p>
-          <h1>PAINEL DE ENTREGAS · NATAL 2026</h1>
+          <p class="eyebrow">COZINHA &amp; ENTREGAS</p>
+          <h1>PAINEL NATAL 2026</h1>
         </div>
       </div>
 
@@ -58,20 +50,8 @@
   </header>
 
   <main class="board-main">
-    <!-- Resumo de Produção por Prato (Falta Entregar) -->
-    <section class="production-panel" aria-label="O que falta entregar por prato">
-      <div class="section-bar">
-        <button type="button" class="toggle-prod-btn" id="toggleProdBtn" aria-expanded="true">
-          <span class="section-title">🔥 FALTA ENTREGAR POR PRATO <small>(clique no prato para filtrar)</small></span>
-          <span class="chevron" id="prodChevron">▼</span>
-        </button>
-        <button type="button" class="clear-dish-btn" id="clearDishBtn" hidden>✕ LIMPAR FILTRO DE PRATO</button>
-      </div>
-      <div class="dish-grid" id="dishGrid"></div>
-    </section>
-
-    <!-- Controles e Filtros -->
-    <section class="controls-bar" aria-label="Filtros do painel">
+    <!-- Controles e Filtros (logo no topo para Malu e equipe de entregas) -->
+    <section class="controls-bar" id="ordersSection" aria-label="Filtros do painel">
       <div class="tab-group" role="tablist" aria-label="Data do evento">
         <button type="button" class="tab-btn active" data-event="24/12" role="tab" aria-selected="true">NATAL 24/12 <span class="count-pill" id="cnt24">0</span></button>
         <button type="button" class="tab-btn" data-event="31/12" role="tab" aria-selected="false">RÉVEILLON 31/12 <span class="count-pill" id="cnt31">0</span></button>
@@ -87,6 +67,8 @@
       <div class="search-wrap">
         <input type="search" id="searchInput" placeholder="Buscar cliente, prato ou código..." autocomplete="off" aria-label="Buscar cliente, prato ou código">
       </div>
+
+      <a href="#producaoPratos" class="jump-prod-btn">↓ SALDO POR PRATO</a>
     </section>
 
     <div class="active-filter-banner" id="activeFilterBanner" hidden>
@@ -117,6 +99,18 @@
         </tbody>
       </table>
     </div>
+
+    <!-- Resumo de Produção por Prato (no final para a cozinha consultar com calma) -->
+    <section class="production-panel" id="producaoPratos" aria-label="O que falta entregar por prato">
+      <div class="section-bar">
+        <button type="button" class="toggle-prod-btn" id="toggleProdBtn" aria-expanded="true">
+          <span class="section-title">🔥 FALTA ENTREGAR POR PRATO <small>(clique no prato para filtrar pedidos acima)</small></span>
+          <span class="chevron" id="prodChevron">▼</span>
+        </button>
+        <button type="button" class="clear-dish-btn" id="clearDishBtn" hidden>✕ LIMPAR FILTRO DE PRATO</button>
+      </div>
+      <div class="dish-grid" id="dishGrid"></div>
+    </section>
   </main>
 
   <footer class="board-footer">

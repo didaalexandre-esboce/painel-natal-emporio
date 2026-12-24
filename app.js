@@ -196,7 +196,18 @@
           })
           .join('');
 
-        const travessaClass = (o.travessa_propria || '').toUpperCase() === 'SIM' ? 'propria' : '';
+        const travRaw = (o.travessa_propria || '').trim().toUpperCase();
+        let travessaClass = '';
+        let travessaLabel = '⏳ A CONFIRMAR';
+        if (travRaw === 'SIM' || travRaw === 'S' || travRaw.includes('PROPRIA') || travRaw.includes('PRÓPRIA')) {
+          travessaClass = 'propria';
+          travessaLabel = '🍽️ TRAVESSA PRÓPRIA';
+        } else if (travRaw === 'NAO' || travRaw === 'NÃO' || travRaw === 'N' || travRaw.includes('DESC')) {
+          travessaClass = 'descartavel';
+          travessaLabel = '📦 DESCARTÁVEL';
+        } else if (travRaw && travRaw !== '-') {
+          travessaLabel = o.travessa_propria;
+        }
         const baixaText = o.horario_baixa || '--:--';
         const baixaEmpty = !o.horario_baixa ? 'empty' : '';
 
@@ -216,7 +227,7 @@
               <ul class="product-list">${prodHtml}</ul>
             </td>
             <td class="cell-tray">
-              <span class="tray-pill ${travessaClass}">${escapeHtml(o.travessa_propria || '-')}</span>
+              <span class="tray-pill ${travessaClass}">${escapeHtml(travessaLabel)}</span>
             </td>
             <td class="cell-obs">
               <span class="obs-text">${escapeHtml(o.obs || '-')}</span>
@@ -289,6 +300,9 @@
     const dish = chip.dataset.dish;
     state.dishFilter = state.dishFilter === dish ? '' : dish;
     renderAll();
+    if (state.dishFilter) {
+      document.getElementById('ordersSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   });
 
   const clearDish = () => {
