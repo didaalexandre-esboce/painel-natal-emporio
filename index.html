@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Empório Gastronômico — Painel de Cozinha Natal 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="board-header">
+    <div class="header-top">
+      <div class="brand-block">
+        <div class="airport-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 11h18"/>
+            <path d="M5 11a7 7 0 0 1 14 0"/>
+            <path d="M12 4V2"/>
+            <path d="M2 15h20"/>
+            <path d="M4 19h16"/>
+          </svg>
+        </div>
+        <div>
+          <p class="eyebrow">EMPÓRIO GASTRONÔMICO · COZINHA</p>
+          <h1>PAINEL DE ENTREGAS · NATAL 2026</h1>
+        </div>
+      </div>
+
+      <div class="clock-block">
+        <div class="live-clock" id="liveClock" aria-label="Horário atual">--:--:--</div>
+        <div class="sync-meta">
+          <span class="pulse-dot" id="syncDot"></span>
+          <span id="lastSync">Carregando...</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="kpi-strip" aria-label="Resumo de entregas">
+      <div class="kpi-flap kpi-pending">
+        <span class="kpi-label">FALTA ENTREGAR</span>
+        <strong class="kpi-value" id="kpiPendentes">00</strong>
+      </div>
+      <div class="kpi-flap kpi-done">
+        <span class="kpi-label">ENTREGUES</span>
+        <strong class="kpi-value" id="kpiEntregues">00</strong>
+      </div>
+      <div class="kpi-flap kpi-total">
+        <span class="kpi-label">TOTAL PEDIDOS</span>
+        <strong class="kpi-value" id="kpiTotal">00</strong>
+      </div>
+      <div class="kpi-flap kpi-dishes">
+        <span class="kpi-label">PRATOS PENDENTES</span>
+        <strong class="kpi-value" id="kpiPratos">00</strong>
+      </div>
+    </section>
+  </header>
+
+  <main class="board-main">
+    <!-- Resumo de Produção por Prato (Falta Entregar) -->
+    <section class="production-panel" aria-label="O que falta entregar por prato">
+      <div class="section-bar">
+        <button type="button" class="toggle-prod-btn" id="toggleProdBtn" aria-expanded="true">
+          <span class="section-title">🔥 FALTA ENTREGAR POR PRATO <small>(clique no prato para filtrar)</small></span>
+          <span class="chevron" id="prodChevron">▼</span>
+        </button>
+        <button type="button" class="clear-dish-btn" id="clearDishBtn" hidden>✕ LIMPAR FILTRO DE PRATO</button>
+      </div>
+      <div class="dish-grid" id="dishGrid"></div>
+    </section>
+
+    <!-- Controles e Filtros -->
+    <section class="controls-bar" aria-label="Filtros do painel">
+      <div class="tab-group" role="tablist" aria-label="Data do evento">
+        <button type="button" class="tab-btn active" data-event="24/12" role="tab" aria-selected="true">NATAL 24/12 <span class="count-pill" id="cnt24">0</span></button>
+        <button type="button" class="tab-btn" data-event="31/12" role="tab" aria-selected="false">RÉVEILLON 31/12 <span class="count-pill" id="cnt31">0</span></button>
+        <button type="button" class="tab-btn" data-event="ALL" role="tab" aria-selected="false">TODOS <span class="count-pill" id="cntAll">0</span></button>
+      </div>
+
+      <div class="status-group" role="group" aria-label="Filtrar por situação">
+        <button type="button" class="status-btn active" data-status="PENDENTE">PENDENTES</button>
+        <button type="button" class="status-btn" data-status="ENTREGUE">ENTREGUES</button>
+        <button type="button" class="status-btn" data-status="ALL">TODOS</button>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="Buscar cliente, prato ou código..." autocomplete="off" aria-label="Buscar cliente, prato ou código">
+      </div>
+    </section>
+
+    <div class="active-filter-banner" id="activeFilterBanner" hidden>
+      <span id="activeFilterText"></span>
+      <button type="button" id="bannerClearBtn">MOSTRAR TODOS</button>
+    </div>
+
+    <!-- Tabela Split-Flap Responsiva -->
+    <div tabindex="0" role="region" aria-labelledby="orders-table-caption" class="table-wrapper">
+      <table id="ordersTable">
+        <caption id="orders-table-caption" class="sr-only">Painel de pedidos de Natal e Réveillon 2026 do Empório Gastronômico</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="col-status">SITUAÇÃO</th>
+            <th scope="col" class="col-time">HORÁRIO</th>
+            <th scope="col" class="col-client">CLIENTE</th>
+            <th scope="col" class="col-products">PRODUTOS</th>
+            <th scope="col" class="col-tray">TRAVESSA</th>
+            <th scope="col" class="col-obs">OBS</th>
+            <th scope="col" class="col-wa">WHATSAPP</th>
+            <th scope="col" class="col-baixa">BAIXA</th>
+          </tr>
+        </thead>
+        <tbody id="ordersBody">
+          <tr>
+            <td colspan="8" class="empty-state">Carregando painel de entregas...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="board-footer">
+    <span>EMPÓRIO GASTRONÔMICO · ATUALIZAÇÃO AUTOMÁTICA A CADA 60s</span>
+    <button type="button" class="refresh-btn" id="manualRefreshBtn">↻ ATUALIZAR AGORA</button>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
