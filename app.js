@@ -2,7 +2,7 @@
   const state = {
     orders: [],
     updatedAt: '',
-    eventFilter: '24/12',
+    eventFilter: '31/12',
     statusFilter: 'PENDENTE',
     dishFilter: '',
     search: '',
@@ -243,7 +243,7 @@
     doc.setTextColor(246, 239, 164);
     doc.setFont('helvetica', 'bold');
     doc.setFontSize(16);
-    doc.text('FICHA DE PEDIDO · NATAL 2026', 60, 14);
+    doc.text('FICHA DE PEDIDO · RÉVEILLON 2026', 60, 14);
     doc.setFont('helvetica', 'normal');
     doc.setFontSize(9.5);
     doc.setTextColor(235, 232, 220);
@@ -406,8 +406,8 @@
     }
 
     const suffix = state.dishFilter ? slugify(state.dishFilter) : slugify(state.statusFilter);
-    const filename = `Pedidos_Natal_${suffix}.pdf`;
-    await saveOrSharePdf(doc, filename, `Pedidos Natal - ${suffix}`);
+    const filename = `Pedidos_Reveillon_${suffix}.pdf`;
+    await saveOrSharePdf(doc, filename, `Pedidos Réveillon - ${suffix}`);
   }
 
   async function exportProductionPdf() {
