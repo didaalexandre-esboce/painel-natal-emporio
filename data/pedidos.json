@@ -1,61 +1,9 @@
 {
-  "updated_at": "31/12/2026 11:26",
-  "updated_iso": "2026-12-31T11:26:59",
+  "updated_at": "31/12/2026 12:27",
+  "updated_iso": "2026-12-31T12:27:04",
   "source_fetched_at": "2026-12-31T07:34:42",
   "total_orders": 41,
   "orders": [
-    {
-      "code": "0099-C",
-      "uid": "54F42671-301B-4FB4-BD2C-A38473DB329D",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "10:30",
-      "horario_baixa": "",
-      "cliente": "Paulo Eduardo Damasceno Melo",
-      "whatsapp": "5511985479816",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "Farofa de banana da terra: 0,750 g\nMedalhão de filé mignon ao molho vinho: 1kg200\nArroz com amêndoas: 0,500 g\nBanofe: 0,800 g",
-      "produtos": [
-        {
-          "nome": "Farofa de Banana da Terra",
-          "nome_raw": "Farofa de Banana da Terra Kg",
-          "qtd": 0.75,
-          "unidade": "Kg",
-          "qtd_fmt": "750g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Vinho",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
-          "qtd": 1.2,
-          "unidade": "Kg",
-          "qtd_fmt": "1,2 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Banoffee Doce de Leite e Banana Flambada",
-          "nome_raw": "Banoffee Doce de Leite e Banana Flambada Kg",
-          "qtd": 0.8,
-          "unidade": "Kg",
-          "qtd_fmt": "800g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
     {
       "code": "0087-C",
       "uid": "C47E0E56-7EB5-4A6E-B038-8AC0E1192B71",
@@ -180,76 +128,6 @@
           "qtd": 0.8,
           "unidade": "Kg",
           "qtd_fmt": "800g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0100-C",
-      "uid": "2588C0B1-1A84-4E93-B266-6B0617B19982",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "12:30",
-      "horario_baixa": "",
-      "cliente": "Amanda Pavani",
-      "whatsapp": "5543996126629",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Folheado de Brie com Castanhas e Mel",
-          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
-          "qtd": 0.6,
-          "unidade": "Kg",
-          "qtd_fmt": "600g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
-          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
-          "qtd": 2.0,
-          "unidade": "Unid",
-          "qtd_fmt": "2",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
-          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
-          "qtd": 1.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "1 Unid.",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
-          "qtd": 2.4,
-          "unidade": "Kg",
-          "qtd_fmt": "2,4 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Cheese Cake de Frutas Vermelhas",
-          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
-          "qtd": 1.7,
-          "unidade": "Kg",
-          "qtd_fmt": "1,7 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Banoffee Doce de Leite e Banana Flambada",
-          "nome_raw": "Banoffee Doce de Leite e Banana Flambada Kg",
-          "qtd": 1.7,
-          "unidade": "Kg",
-          "qtd_fmt": "1,7 Kg",
           "obs": "",
           "travessa_propria": false
         }
@@ -935,31 +813,6 @@
       ]
     },
     {
-      "code": "0107-C",
-      "uid": "6320F081-0BD5-4F15-9E2C-1219A96DD63B",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Gis Garbin",
-      "whatsapp": "5543991317979",
-      "travessa_propria": "-",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12\nS/ BRIE",
-      "produtos": [
-        {
-          "nome": "Tábua de Queijos e Frios",
-          "nome_raw": "Tábua de Queijos e Frios Kg",
-          "qtd": 0.75,
-          "unidade": "Kg",
-          "qtd_fmt": "750g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
       "code": "0116-C",
       "uid": "7970590F-E218-4D6B-9911-3B2CAF8EC75E",
       "status": "PENDENTE",
@@ -1083,40 +936,6 @@
           "qtd": 1.3,
           "unidade": "Kg",
           "qtd_fmt": "1,3 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0104-C",
-      "uid": "4FEB7C7E-17CF-4966-9ADA-4AD7BB426B5C",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Luciane M S Munhoz",
-      "whatsapp": "5543999131959",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "",
-      "produtos": [
-        {
-          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
-          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
-          "qtd": 1.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "1 Unid.",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Cheese Cake de Frutas Vermelhas",
-          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
           "obs": "",
           "travessa_propria": false
         }
@@ -1320,49 +1139,6 @@
       ]
     },
     {
-      "code": "0088-C",
-      "uid": "6AC98C32-CEEE-4562-9DAA-29C0F9525605",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Neiva Nunes",
-      "whatsapp": "5543999250470",
-      "travessa_propria": "-",
-      "travessa_detalhe": "",
-      "obs": "AMANDA 31/12\r\n\r\nCOLOCAR A BURRATA",
-      "produtos": [
-        {
-          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
-          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
-          "qtd": 1.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "1 Unid.",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Torrada Neutra",
-          "nome_raw": "Torrada Neutra KG",
-          "qtd": 0.148,
-          "unidade": "Kg",
-          "qtd_fmt": "148g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Torrada Neutra",
-          "nome_raw": "Torrada Neutra KG",
-          "qtd": 0.138,
-          "unidade": "Kg",
-          "qtd_fmt": "138g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
       "code": "229253",
       "uid": "8697E536-C520-4C99-A6CF-E82A1A956413",
       "status": "PENDENTE",
@@ -1544,6 +1320,58 @@
       ]
     },
     {
+      "code": "0099-C",
+      "uid": "54F42671-301B-4FB4-BD2C-A38473DB329D",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "10:30",
+      "horario_baixa": "11:51",
+      "cliente": "Paulo Eduardo Damasceno Melo",
+      "whatsapp": "5511985479816",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "Farofa de banana da terra: 0,750 g\nMedalhão de filé mignon ao molho vinho: 1kg200\nArroz com amêndoas: 0,500 g\nBanofe: 0,800 g",
+      "produtos": [
+        {
+          "nome": "Farofa de Banana da Terra",
+          "nome_raw": "Farofa de Banana da Terra Kg",
+          "qtd": 0.75,
+          "unidade": "Kg",
+          "qtd_fmt": "750g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Vinho",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
+          "qtd": 1.2,
+          "unidade": "Kg",
+          "qtd_fmt": "1,2 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Banoffee Doce de Leite e Banana Flambada",
+          "nome_raw": "Banoffee Doce de Leite e Banana Flambada Kg",
+          "qtd": 0.8,
+          "unidade": "Kg",
+          "qtd_fmt": "800g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0090-C",
       "uid": "2089A926-EBB0-42CF-A530-D8B6A4D1EED1",
       "status": "ENTREGUE",
@@ -1596,6 +1424,76 @@
       ]
     },
     {
+      "code": "0100-C",
+      "uid": "2588C0B1-1A84-4E93-B266-6B0617B19982",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "12:30",
+      "horario_baixa": "11:56",
+      "cliente": "Amanda Pavani",
+      "whatsapp": "5543996126629",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Folheado de Brie com Castanhas e Mel",
+          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
+          "qtd": 0.6,
+          "unidade": "Kg",
+          "qtd_fmt": "600g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
+          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
+          "qtd": 2.0,
+          "unidade": "Unid",
+          "qtd_fmt": "2",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
+          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
+          "qtd": 1.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "1 Unid.",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+          "qtd": 2.4,
+          "unidade": "Kg",
+          "qtd_fmt": "2,4 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Cheese Cake de Frutas Vermelhas",
+          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
+          "qtd": 1.7,
+          "unidade": "Kg",
+          "qtd_fmt": "1,7 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Banoffee Doce de Leite e Banana Flambada",
+          "nome_raw": "Banoffee Doce de Leite e Banana Flambada Kg",
+          "qtd": 1.7,
+          "unidade": "Kg",
+          "qtd_fmt": "1,7 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0117-C",
       "uid": "083A6713-1661-4429-9923-0C954687C3F1",
       "status": "ENTREGUE",
@@ -1621,6 +1519,31 @@
       ]
     },
     {
+      "code": "0107-C",
+      "uid": "6320F081-0BD5-4F15-9E2C-1219A96DD63B",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "12:10",
+      "cliente": "Gis Garbin",
+      "whatsapp": "5543991317979",
+      "travessa_propria": "-",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12\nS/ BRIE",
+      "produtos": [
+        {
+          "nome": "Tábua de Queijos e Frios",
+          "nome_raw": "Tábua de Queijos e Frios Kg",
+          "qtd": 0.75,
+          "unidade": "Kg",
+          "qtd_fmt": "750g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0095-C",
       "uid": "AB61EDFF-5655-480D-95B1-B24FB89DF87E",
       "status": "ENTREGUE",
@@ -1640,6 +1563,40 @@
           "qtd": 1.5,
           "unidade": "Kg",
           "qtd_fmt": "1,5 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0104-C",
+      "uid": "4FEB7C7E-17CF-4966-9ADA-4AD7BB426B5C",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "11:35",
+      "cliente": "Luciane M S Munhoz",
+      "whatsapp": "5543999131959",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "",
+      "produtos": [
+        {
+          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
+          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
+          "qtd": 1.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "1 Unid.",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Cheese Cake de Frutas Vermelhas",
+          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
           "obs": "",
           "travessa_propria": false
         }
@@ -1710,6 +1667,49 @@
           "qtd": 0.168,
           "unidade": "Kg",
           "qtd_fmt": "168g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0088-C",
+      "uid": "6AC98C32-CEEE-4562-9DAA-29C0F9525605",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "12:03",
+      "cliente": "Neiva Nunes",
+      "whatsapp": "5543999250470",
+      "travessa_propria": "-",
+      "travessa_detalhe": "",
+      "obs": "AMANDA 31/12\r\n\r\nCOLOCAR A BURRATA",
+      "produtos": [
+        {
+          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
+          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
+          "qtd": 1.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "1 Unid.",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Torrada Neutra",
+          "nome_raw": "Torrada Neutra KG",
+          "qtd": 0.148,
+          "unidade": "Kg",
+          "qtd_fmt": "148g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Torrada Neutra",
+          "nome_raw": "Torrada Neutra KG",
+          "qtd": 0.138,
+          "unidade": "Kg",
+          "qtd_fmt": "138g",
           "obs": "",
           "travessa_propria": false
         }
