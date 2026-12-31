@@ -1,6 +1,6 @@
 {
-  "updated_at": "31/12/2026 14:13",
-  "updated_iso": "2026-12-31T14:13:45",
+  "updated_at": "31/12/2026 14:28",
+  "updated_iso": "2026-12-31T14:28:09",
   "source_fetched_at": "2026-12-31T07:34:42",
   "total_orders": 41,
   "orders": [
@@ -48,67 +48,6 @@
       ]
     },
     {
-      "code": "0103-C",
-      "uid": "84DF8BCC-DE0E-4C7A-93C3-182DE31B9F9E",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "15:00",
-      "horario_baixa": "",
-      "cliente": "Luis Fernando",
-      "whatsapp": "5543999720740",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
-          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
-          "qtd": 1.0,
-          "unidade": "Unid",
-          "qtd_fmt": "1",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 0.6,
-          "unidade": "Kg",
-          "qtd_fmt": "600g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Salpicão de Frango Defumado",
-          "nome_raw": "Salpicão de Frango Defumado Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Conchiglione de Figo com Queijo Gouda",
-          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
-          "qtd": 2.0,
-          "unidade": "Kg",
-          "qtd_fmt": "2 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
-          "qtd": 2.0,
-          "unidade": "Kg",
-          "qtd_fmt": "2 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
       "code": "0096-C",
       "uid": "EBA09D9D-E272-4E19-981A-F3968860F0CB",
       "status": "PENDENTE",
@@ -128,49 +67,6 @@
           "qtd": 3.0,
           "unidade": "Kg",
           "qtd_fmt": "3 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0025-C",
-      "uid": "ECDB61BE-5A32-4A1F-B4F7-47FFD31CAFDE",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "16:00",
-      "horario_baixa": "",
-      "cliente": "Camila Castro",
-      "whatsapp": "5543996625023",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12\r\n16H",
-      "produtos": [
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 0.6,
-          "unidade": "Kg",
-          "qtd_fmt": "600g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Farofa de Banana da Terra",
-          "nome_raw": "Farofa de Banana da Terra Kg",
-          "qtd": 0.6,
-          "unidade": "Kg",
-          "qtd_fmt": "600g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
-          "qtd": 0.8,
-          "unidade": "Kg",
-          "qtd_fmt": "800g",
           "obs": "",
           "travessa_propria": false
         }
@@ -458,31 +354,6 @@
           "qtd_fmt": "1 Kg",
           "obs": "",
           "travessa_propria": true
-        }
-      ]
-    },
-    {
-      "code": "0110-C",
-      "uid": "7BCE421E-5614-4EE8-8773-1DF7E4E7D355",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Danielle Moraes",
-      "whatsapp": "5543988493180",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
-          "qtd": 2.5,
-          "unidade": "Kg",
-          "qtd_fmt": "2,5 Kg",
-          "obs": "",
-          "travessa_propria": false
         }
       ]
     },
@@ -1227,6 +1098,110 @@
       ]
     },
     {
+      "code": "0103-C",
+      "uid": "84DF8BCC-DE0E-4C7A-93C3-182DE31B9F9E",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "15:00",
+      "horario_baixa": "14:24",
+      "cliente": "Luis Fernando",
+      "whatsapp": "5543999720740",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
+          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
+          "qtd": 1.0,
+          "unidade": "Unid",
+          "qtd_fmt": "1",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 0.6,
+          "unidade": "Kg",
+          "qtd_fmt": "600g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Salpicão de Frango Defumado",
+          "nome_raw": "Salpicão de Frango Defumado Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Conchiglione de Figo com Queijo Gouda",
+          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
+          "qtd": 2.0,
+          "unidade": "Kg",
+          "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+          "qtd": 2.0,
+          "unidade": "Kg",
+          "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0025-C",
+      "uid": "ECDB61BE-5A32-4A1F-B4F7-47FFD31CAFDE",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "16:00",
+      "horario_baixa": "14:13",
+      "cliente": "Camila Castro",
+      "whatsapp": "5543996625023",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12\r\n16H",
+      "produtos": [
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 0.6,
+          "unidade": "Kg",
+          "qtd_fmt": "600g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Farofa de Banana da Terra",
+          "nome_raw": "Farofa de Banana da Terra Kg",
+          "qtd": 0.6,
+          "unidade": "Kg",
+          "qtd_fmt": "600g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+          "qtd": 0.8,
+          "unidade": "Kg",
+          "qtd_fmt": "800g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0108-C",
       "uid": "7214E1DD-701C-41B6-81D8-D4AB408F7EA6",
       "status": "ENTREGUE",
@@ -1350,6 +1325,31 @@
           "qtd": 1.0,
           "unidade": "Kg",
           "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0110-C",
+      "uid": "7BCE421E-5614-4EE8-8773-1DF7E4E7D355",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "14:18",
+      "cliente": "Danielle Moraes",
+      "whatsapp": "5543988493180",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+          "qtd": 2.5,
+          "unidade": "Kg",
+          "qtd_fmt": "2,5 Kg",
           "obs": "",
           "travessa_propria": false
         }
