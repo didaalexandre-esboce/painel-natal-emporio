@@ -1,77 +1,9 @@
 {
-  "updated_at": "31/12/2026 10:27",
-  "updated_iso": "2026-12-31T10:27:17",
+  "updated_at": "31/12/2026 11:26",
+  "updated_iso": "2026-12-31T11:26:59",
   "source_fetched_at": "2026-12-31T07:34:42",
   "total_orders": 41,
   "orders": [
-    {
-      "code": "0091-C",
-      "uid": "C48C566E-FA40-4607-B5B1-9E788987CDFC",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "10:00",
-      "horario_baixa": "",
-      "cliente": "Juliana Santos",
-      "whatsapp": "5543999556415",
-      "travessa_propria": "SIM",
-      "travessa_detalhe": "TRAVESSA PRÓPRIA (SOUSPLAT)",
-      "obs": "RETIRADA 31/12 \r\n10H",
-      "produtos": [
-        {
-          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
-          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
-          "qtd": 1.0,
-          "unidade": "Unid",
-          "qtd_fmt": "1",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Caponata de Berinjela",
-          "nome_raw": "Caponata de Berinjela KG",
-          "qtd": 0.6,
-          "unidade": "Kg",
-          "qtd_fmt": "600g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0098-C",
-      "uid": "8B5A19E3-CA4D-4C73-A5CC-E50438C1795C",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "10:00",
-      "horario_baixa": "",
-      "cliente": "Laura Bernardes",
-      "whatsapp": "5543991017414",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12 \n10h",
-      "produtos": [
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Torta de Camarão",
-          "nome_raw": "Torta de Camarão Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
     {
       "code": "0099-C",
       "uid": "54F42671-301B-4FB4-BD2C-A38473DB329D",
@@ -162,58 +94,6 @@
           "qtd": 1.0,
           "unidade": "Kg",
           "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0090-C",
-      "uid": "2089A926-EBB0-42CF-A530-D8B6A4D1EED1",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "11:00",
-      "horario_baixa": "",
-      "cliente": "Marcelo Militão",
-      "whatsapp": "5543999536894",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12\r\n11h\r\n\r\nFOLHEADO SEM CASTANHA",
-      "produtos": [
-        {
-          "nome": "Folheado de Brie com Castanhas e Mel",
-          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 0.4,
-          "unidade": "Kg",
-          "qtd_fmt": "400g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
-          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
-          "qtd": 1.0,
-          "unidade": "Unid",
-          "qtd_fmt": "1",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Tábua de Queijos e Frios",
-          "nome_raw": "Tábua de Queijos e Frios Kg",
-          "qtd": 0.7,
-          "unidade": "Kg",
-          "qtd_fmt": "700g",
           "obs": "",
           "travessa_propria": false
         }
@@ -1596,25 +1476,120 @@
       ]
     },
     {
-      "code": "0118-C",
-      "uid": "368E2F82-B68E-444F-913D-5DEF2434AC46",
-      "status": "PENDENTE",
+      "code": "0091-C",
+      "uid": "C48C566E-FA40-4607-B5B1-9E788987CDFC",
+      "status": "ENTREGUE",
       "data_evento": "31/12",
       "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Silvia",
-      "whatsapp": "5543988071207",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12",
+      "horario_agendado": "10:00",
+      "horario_baixa": "10:42",
+      "cliente": "Juliana Santos",
+      "whatsapp": "5543999556415",
+      "travessa_propria": "SIM",
+      "travessa_detalhe": "TRAVESSA PRÓPRIA (SOUSPLAT)",
+      "obs": "RETIRADA 31/12 \r\n10H",
       "produtos": [
         {
-          "nome": "Cheese Cake de Frutas Vermelhas",
-          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
-          "qtd": 1.7,
+          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
+          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
+          "qtd": 1.0,
+          "unidade": "Unid",
+          "qtd_fmt": "1",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Caponata de Berinjela",
+          "nome_raw": "Caponata de Berinjela KG",
+          "qtd": 0.6,
           "unidade": "Kg",
-          "qtd_fmt": "1,7 Kg",
+          "qtd_fmt": "600g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0098-C",
+      "uid": "8B5A19E3-CA4D-4C73-A5CC-E50438C1795C",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "10:00",
+      "horario_baixa": "10:27",
+      "cliente": "Laura Bernardes",
+      "whatsapp": "5543991017414",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12 \n10h",
+      "produtos": [
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Torta de Camarão",
+          "nome_raw": "Torta de Camarão Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0090-C",
+      "uid": "2089A926-EBB0-42CF-A530-D8B6A4D1EED1",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "11:00",
+      "horario_baixa": "10:43",
+      "cliente": "Marcelo Militão",
+      "whatsapp": "5543999536894",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12\r\n11h\r\n\r\nFOLHEADO SEM CASTANHA",
+      "produtos": [
+        {
+          "nome": "Folheado de Brie com Castanhas e Mel",
+          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 0.4,
+          "unidade": "Kg",
+          "qtd_fmt": "400g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Carpaccio com Molho de Alcaparras e Parmesão",
+          "nome_raw": "Carpaccio com Molho de Alcaparras e Parmesão Unid",
+          "qtd": 1.0,
+          "unidade": "Unid",
+          "qtd_fmt": "1",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Tábua de Queijos e Frios",
+          "nome_raw": "Tábua de Queijos e Frios Kg",
+          "qtd": 0.7,
+          "unidade": "Kg",
+          "qtd_fmt": "700g",
           "obs": "",
           "travessa_propria": false
         }
@@ -1735,6 +1710,31 @@
           "qtd": 0.168,
           "unidade": "Kg",
           "qtd_fmt": "168g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0118-C",
+      "uid": "368E2F82-B68E-444F-913D-5DEF2434AC46",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "11:16",
+      "cliente": "Silvia",
+      "whatsapp": "5543988071207",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Cheese Cake de Frutas Vermelhas",
+          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
+          "qtd": 1.7,
+          "unidade": "Kg",
+          "qtd_fmt": "1,7 Kg",
           "obs": "",
           "travessa_propria": false
         }
