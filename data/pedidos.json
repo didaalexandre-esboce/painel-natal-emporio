@@ -1,6 +1,6 @@
 {
-  "updated_at": "31/12/2026 12:27",
-  "updated_iso": "2026-12-31T12:27:04",
+  "updated_at": "31/12/2026 13:27",
+  "updated_iso": "2026-12-31T13:27:12",
   "source_fetched_at": "2026-12-31T07:34:42",
   "total_orders": 41,
   "orders": [
@@ -42,92 +42,6 @@
           "qtd": 1.0,
           "unidade": "Kg",
           "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0094-C",
-      "uid": "6934C2DE-9164-453A-BEF5-BBF736C3C73E",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "11:00",
-      "horario_baixa": "",
-      "cliente": "Ruth Tresso Terrin",
-      "whatsapp": "5543999933130",
-      "travessa_propria": "SIM",
-      "travessa_detalhe": "5 TRAVESSA PROPRIA",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Lombo Recheado",
-          "nome_raw": "Lombo Recheado Kg",
-          "qtd": 2.0,
-          "unidade": "Kg",
-          "qtd_fmt": "2 Kg",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Tender Glaceado ao Molho de Laranja e Mel",
-          "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
-          "qtd": 0.6,
-          "unidade": "Kg",
-          "qtd_fmt": "600g",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Salpicão de Frango Defumado",
-          "nome_raw": "Salpicão de Frango Defumado Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Cheese Cake de Frutas Vermelhas",
-          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
-          "qtd": 1.7,
-          "unidade": "Kg",
-          "qtd_fmt": "1,7 Kg",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Crostata de Alho",
-          "nome_raw": "Crostata de Alho",
-          "qtd": 1.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "1 Unid.",
-          "obs": "",
-          "travessa_propria": true
-        }
-      ]
-    },
-    {
-      "code": "0092-C",
-      "uid": "278F9D30-F907-4CE4-BF30-6510AE18D217",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "11:00",
-      "horario_baixa": "",
-      "cliente": "Sibelle Villa",
-      "whatsapp": "5543996009232",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12\r\n11H",
-      "produtos": [
-        {
-          "nome": "Tender Glaceado ao Molho de Laranja e Mel",
-          "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
-          "qtd": 0.8,
-          "unidade": "Kg",
-          "qtd_fmt": "800g",
           "obs": "",
           "travessa_propria": false
         }
@@ -942,31 +856,6 @@
       ]
     },
     {
-      "code": "0120-C",
-      "uid": "BACA5F6D-DE30-4AD5-B5E5-035B753C0C2B",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Luciano",
-      "whatsapp": "5543988235867",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Conchiglione de Figo com Queijo Gouda",
-          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
       "code": "0115-C",
       "uid": "C8481295-3509-4F35-A8AA-CAAA7B1E5495",
       "status": "PENDENTE",
@@ -1424,6 +1313,92 @@
       ]
     },
     {
+      "code": "0094-C",
+      "uid": "6934C2DE-9164-453A-BEF5-BBF736C3C73E",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "11:00",
+      "horario_baixa": "13:14",
+      "cliente": "Ruth Tresso Terrin",
+      "whatsapp": "5543999933130",
+      "travessa_propria": "SIM",
+      "travessa_detalhe": "5 TRAVESSA PROPRIA",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Lombo Recheado",
+          "nome_raw": "Lombo Recheado Kg",
+          "qtd": 2.0,
+          "unidade": "Kg",
+          "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Tender Glaceado ao Molho de Laranja e Mel",
+          "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
+          "qtd": 0.6,
+          "unidade": "Kg",
+          "qtd_fmt": "600g",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Salpicão de Frango Defumado",
+          "nome_raw": "Salpicão de Frango Defumado Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Cheese Cake de Frutas Vermelhas",
+          "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
+          "qtd": 1.7,
+          "unidade": "Kg",
+          "qtd_fmt": "1,7 Kg",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Crostata de Alho",
+          "nome_raw": "Crostata de Alho",
+          "qtd": 1.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "1 Unid.",
+          "obs": "",
+          "travessa_propria": true
+        }
+      ]
+    },
+    {
+      "code": "0092-C",
+      "uid": "278F9D30-F907-4CE4-BF30-6510AE18D217",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "11:00",
+      "horario_baixa": "12:43",
+      "cliente": "Sibelle Villa",
+      "whatsapp": "5543996009232",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12\r\n11H",
+      "produtos": [
+        {
+          "nome": "Tender Glaceado ao Molho de Laranja e Mel",
+          "nome_raw": "Tender Glaceado ao Molho de Laranja e Mel Kg",
+          "qtd": 0.8,
+          "unidade": "Kg",
+          "qtd_fmt": "800g",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0100-C",
       "uid": "2588C0B1-1A84-4E93-B266-6B0617B19982",
       "status": "ENTREGUE",
@@ -1594,6 +1569,31 @@
         {
           "nome": "Cheese Cake de Frutas Vermelhas",
           "nome_raw": "Cheese Cake de Frutas Vermelhas Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0120-C",
+      "uid": "BACA5F6D-DE30-4AD5-B5E5-035B753C0C2B",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "13:08",
+      "cliente": "Luciano",
+      "whatsapp": "5543988235867",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Conchiglione de Figo com Queijo Gouda",
+          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
           "qtd": 1.0,
           "unidade": "Kg",
           "qtd_fmt": "1 Kg",
