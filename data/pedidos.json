@@ -1,6 +1,6 @@
 {
-  "updated_at": "31/12/2026 08:28",
-  "updated_iso": "2026-12-31T08:28:00",
+  "updated_at": "31/12/2026 09:06",
+  "updated_iso": "2026-12-31T09:06:18",
   "source_fetched_at": "2026-12-31T07:34:42",
   "total_orders": 41,
   "orders": [
@@ -824,31 +824,6 @@
       ]
     },
     {
-      "code": "0117-C",
-      "uid": "083A6713-1661-4429-9923-0C954687C3F1",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Ana Paula",
-      "whatsapp": "5543988315117",
-      "travessa_propria": "-",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Tábua de Queijos e Frios",
-          "nome_raw": "Tábua de Queijos e Frios Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
       "code": "0105-C",
       "uid": "D084408C-8A3E-4FC6-8901-55A236CE315E",
       "status": "PENDENTE",
@@ -1665,6 +1640,31 @@
           "qtd": 1.7,
           "unidade": "Kg",
           "qtd_fmt": "1,7 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0117-C",
+      "uid": "083A6713-1661-4429-9923-0C954687C3F1",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "08:52",
+      "cliente": "Ana Paula",
+      "whatsapp": "5543988315117",
+      "travessa_propria": "-",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Tábua de Queijos e Frios",
+          "nome_raw": "Tábua de Queijos e Frios Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
           "obs": "",
           "travessa_propria": false
         }
