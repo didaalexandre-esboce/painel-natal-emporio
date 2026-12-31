@@ -1,6 +1,6 @@
 {
-  "updated_at": "31/12/2026 07:35",
-  "updated_iso": "2026-12-31T07:35:16",
+  "updated_at": "31/12/2026 08:28",
+  "updated_iso": "2026-12-31T08:28:00",
   "source_fetched_at": "2026-12-31T07:34:42",
   "total_orders": 41,
   "orders": [
@@ -1465,76 +1465,6 @@
       ]
     },
     {
-      "code": "229232",
-      "uid": "BD86A374-A723-47F6-91F1-8681F7F8D2A5",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Miltes",
-      "whatsapp": "",
-      "travessa_propria": "-",
-      "travessa_detalhe": "",
-      "obs": "MILTES \r\n31/12",
-      "produtos": [
-        {
-          "nome": "Carpaccio",
-          "nome_raw": "Carpaccio KG",
-          "qtd": 0.066,
-          "unidade": "Kg",
-          "qtd_fmt": "66g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Carpaccio",
-          "nome_raw": "Carpaccio KG",
-          "qtd": 0.076,
-          "unidade": "Kg",
-          "qtd_fmt": "76g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Carpaccio",
-          "nome_raw": "Carpaccio KG",
-          "qtd": 0.07,
-          "unidade": "Kg",
-          "qtd_fmt": "70g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Carpaccio",
-          "nome_raw": "Carpaccio KG",
-          "qtd": 0.07,
-          "unidade": "Kg",
-          "qtd_fmt": "70g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Carpaccio",
-          "nome_raw": "Carpaccio KG",
-          "qtd": 0.07,
-          "unidade": "Kg",
-          "qtd_fmt": "70g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Molho de Alcaparra",
-          "nome_raw": "Molho de Alcaparra KG",
-          "qtd": 0.168,
-          "unidade": "Kg",
-          "qtd_fmt": "168g",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
-    {
       "code": "0106-C",
       "uid": "1CC69D52-2147-40A9-AECC-D23AA25F8AF6",
       "status": "PENDENTE",
@@ -1735,6 +1665,76 @@
           "qtd": 1.7,
           "unidade": "Kg",
           "qtd_fmt": "1,7 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "229232",
+      "uid": "BD86A374-A723-47F6-91F1-8681F7F8D2A5",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "08:23",
+      "cliente": "Miltes",
+      "whatsapp": "",
+      "travessa_propria": "-",
+      "travessa_detalhe": "",
+      "obs": "MILTES \r\n31/12",
+      "produtos": [
+        {
+          "nome": "Carpaccio",
+          "nome_raw": "Carpaccio KG",
+          "qtd": 0.066,
+          "unidade": "Kg",
+          "qtd_fmt": "66g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Carpaccio",
+          "nome_raw": "Carpaccio KG",
+          "qtd": 0.076,
+          "unidade": "Kg",
+          "qtd_fmt": "76g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Carpaccio",
+          "nome_raw": "Carpaccio KG",
+          "qtd": 0.07,
+          "unidade": "Kg",
+          "qtd_fmt": "70g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Carpaccio",
+          "nome_raw": "Carpaccio KG",
+          "qtd": 0.07,
+          "unidade": "Kg",
+          "qtd_fmt": "70g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Carpaccio",
+          "nome_raw": "Carpaccio KG",
+          "qtd": 0.07,
+          "unidade": "Kg",
+          "qtd_fmt": "70g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Molho de Alcaparra",
+          "nome_raw": "Molho de Alcaparra KG",
+          "qtd": 0.168,
+          "unidade": "Kg",
+          "qtd_fmt": "168g",
           "obs": "",
           "travessa_propria": false
         }
