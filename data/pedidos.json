@@ -1,79 +1,9 @@
 {
-  "updated_at": "31/12/2026 16:28",
-  "updated_iso": "2026-12-31T16:28:12",
+  "updated_at": "31/12/2026 17:28",
+  "updated_iso": "2026-12-31T17:28:07",
   "source_fetched_at": "2026-12-31T07:34:42",
   "total_orders": 41,
   "orders": [
-    {
-      "code": "0112-C",
-      "uid": "22F7F885-2E8E-4C91-96BC-E9193F65B996",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Adriana Castreghini",
-      "whatsapp": "5543996534361",
-      "travessa_propria": "NÃO",
-      "travessa_detalhe": "",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Pernil",
-          "nome_raw": "Pernil Kg",
-          "qtd": 1.8,
-          "unidade": "Kg",
-          "qtd_fmt": "1,8 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Rondelli de Ricota Defumada com Nozes",
-          "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
-          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
-          "qtd": 1.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "1 Unid.",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Vinho",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Torta de Frango",
-          "nome_raw": "Torta de Frango Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        }
-      ]
-    },
     {
       "code": "PDF-01",
       "uid": "PDF-ALEXANDRE-MARCO",
@@ -96,112 +26,6 @@
           "qtd_fmt": "2 Kg",
           "obs": "",
           "travessa_propria": false
-        }
-      ]
-    },
-    {
-      "code": "0027-C",
-      "uid": "935CD325-AA5E-40A7-9FEC-D9FB7A9AEFBE",
-      "status": "PENDENTE",
-      "data_evento": "31/12",
-      "tipo_retirada": "RETIRADA",
-      "horario_agendado": "",
-      "horario_baixa": "",
-      "cliente": "Cadu Furlaneti Dionizio Pereira",
-      "whatsapp": "5518997553986",
-      "travessa_propria": "SIM",
-      "travessa_detalhe": "10 TRAVESSAS PROPRIAS",
-      "obs": "RETIRADA 31/12",
-      "produtos": [
-        {
-          "nome": "Tábua de Queijos e Frios",
-          "nome_raw": "Tábua de Queijos e Frios Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Queijo Brie com Castanhas e Mel",
-          "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
-          "qtd": 0.5,
-          "unidade": "Kg",
-          "qtd_fmt": "500g",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Folheado de Brie com Castanhas e Mel",
-          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
-          "qtd": 1.7,
-          "unidade": "Kg",
-          "qtd_fmt": "1,7 Kg",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
-          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
-          "qtd": 2.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "2 Unid.",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Congrio Grelhado com Mel e Amêndoas",
-          "nome_raw": "Congrio Grelhado com Mel e Amêndoas Kg",
-          "qtd": 0.7,
-          "unidade": "Kg",
-          "qtd_fmt": "700g",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
-          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
-          "qtd": 2.0,
-          "unidade": "Kg",
-          "qtd_fmt": "2 Kg",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Conchiglione de Figo com Queijo Gouda",
-          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Salada Natalina",
-          "nome_raw": "Salada Natalina Unid",
-          "qtd": 1.0,
-          "unidade": "Unid.",
-          "qtd_fmt": "1 Unid.",
-          "obs": "",
-          "travessa_propria": true
-        },
-        {
-          "nome": "Farofa de Banana da Terra",
-          "nome_raw": "Farofa de Banana da Terra Kg",
-          "qtd": 0.7,
-          "unidade": "Kg",
-          "qtd_fmt": "700g",
-          "obs": "",
-          "travessa_propria": false
-        },
-        {
-          "nome": "Arroz com Amêndoa, Romã e Prosseco",
-          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
-          "qtd": 1.0,
-          "unidade": "Kg",
-          "qtd_fmt": "1 Kg",
-          "obs": "",
-          "travessa_propria": true
         }
       ]
     },
@@ -946,6 +770,76 @@
       ]
     },
     {
+      "code": "0112-C",
+      "uid": "22F7F885-2E8E-4C91-96BC-E9193F65B996",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "16:29",
+      "cliente": "Adriana Castreghini",
+      "whatsapp": "5543996534361",
+      "travessa_propria": "NÃO",
+      "travessa_detalhe": "",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Pernil",
+          "nome_raw": "Pernil Kg",
+          "qtd": 1.8,
+          "unidade": "Kg",
+          "qtd_fmt": "1,8 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Rondelli de Ricota Defumada com Nozes",
+          "nome_raw": "Rondelli de Ricota Defumada com Nozes Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
+          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
+          "qtd": 1.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "1 Unid.",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Vinho",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Vinho Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Torta de Frango",
+          "nome_raw": "Torta de Frango Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        }
+      ]
+    },
+    {
       "code": "0113-C",
       "uid": "E3825F9C-08FA-4F6F-B481-F17AB3B5F29D",
       "status": "ENTREGUE",
@@ -1051,6 +945,112 @@
           "qtd_fmt": "1,5 Kg",
           "obs": "",
           "travessa_propria": false
+        }
+      ]
+    },
+    {
+      "code": "0027-C",
+      "uid": "935CD325-AA5E-40A7-9FEC-D9FB7A9AEFBE",
+      "status": "ENTREGUE",
+      "data_evento": "31/12",
+      "tipo_retirada": "RETIRADA",
+      "horario_agendado": "",
+      "horario_baixa": "16:46",
+      "cliente": "Cadu Furlaneti Dionizio Pereira",
+      "whatsapp": "5518997553986",
+      "travessa_propria": "SIM",
+      "travessa_detalhe": "10 TRAVESSAS PROPRIAS",
+      "obs": "RETIRADA 31/12",
+      "produtos": [
+        {
+          "nome": "Tábua de Queijos e Frios",
+          "nome_raw": "Tábua de Queijos e Frios Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Queijo Brie com Castanhas e Mel",
+          "nome_raw": "Queijo Brie com Castanhas e Mel Kg",
+          "qtd": 0.5,
+          "unidade": "Kg",
+          "qtd_fmt": "500g",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Folheado de Brie com Castanhas e Mel",
+          "nome_raw": "Folheado de Brie com Castanhas e Mel Kg",
+          "qtd": 1.7,
+          "unidade": "Kg",
+          "qtd_fmt": "1,7 Kg",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Burrata ao Molho Pesto com Tomate Cereja",
+          "nome_raw": "Burrata ao Molho Pesto com Tomate Cereja Unid",
+          "qtd": 2.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "2 Unid.",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Congrio Grelhado com Mel e Amêndoas",
+          "nome_raw": "Congrio Grelhado com Mel e Amêndoas Kg",
+          "qtd": 0.7,
+          "unidade": "Kg",
+          "qtd_fmt": "700g",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Medalhão de Filé Mignon ao Molho Gorgonzola",
+          "nome_raw": "Medalhão de Filé Mignon ao Molho Gorgonzola Kg",
+          "qtd": 2.0,
+          "unidade": "Kg",
+          "qtd_fmt": "2 Kg",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Conchiglione de Figo com Queijo Gouda",
+          "nome_raw": "Conchiglione de Figo com Queijo Gouda Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Salada Natalina",
+          "nome_raw": "Salada Natalina Unid",
+          "qtd": 1.0,
+          "unidade": "Unid.",
+          "qtd_fmt": "1 Unid.",
+          "obs": "",
+          "travessa_propria": true
+        },
+        {
+          "nome": "Farofa de Banana da Terra",
+          "nome_raw": "Farofa de Banana da Terra Kg",
+          "qtd": 0.7,
+          "unidade": "Kg",
+          "qtd_fmt": "700g",
+          "obs": "",
+          "travessa_propria": false
+        },
+        {
+          "nome": "Arroz com Amêndoa, Romã e Prosseco",
+          "nome_raw": "Arroz com Amêndoa, Romã e Prosseco Kg",
+          "qtd": 1.0,
+          "unidade": "Kg",
+          "qtd_fmt": "1 Kg",
+          "obs": "",
+          "travessa_propria": true
         }
       ]
     },
